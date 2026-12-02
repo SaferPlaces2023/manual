@@ -4,57 +4,83 @@ icon: magnifying-glass
 
 # Barra Laterale destra
 
-A destra della schermata principale, troverai un pannello che elenca tutti i layer geospaziali ("layers") utilizzati per l'attivazione del  [gemello-digitale-digital-twin.md](../gemello-digitale-e-attivazione-nuovo-servizio/gemello-digitale-digital-twin.md "mention") e i layer relativi ai risultati delle [Simulazioni Allagamento - Pericolo e Danno](https://app.gitbook.com/s/6c2VPF8JkgWbiOXryLoV/simulazioni-allagamento-pericolo-e-danno "mention").
+A destra della schermata principale è presente il pannello "_LAYERS_ (Layer)", che elenca tutti i layer geospaziali ("layers") utilizzati per l'attivazione del [gemello-digitale-digital-twin.md](../gemello-digitale-e-attivazione-nuovo-servizio/gemello-digitale-digital-twin.md "mention") e i layer relativi ai risultati delle [Simulazioni Allagamento - Pericolo e Danno](https://app.gitbook.com/s/6c2VPF8JkgWbiOXryLoV/simulazioni-allagamento-pericolo-e-danno "mention").
 
-I layers geospaziali del progetto sono organizzati nei seguenti gruppi di layers:
+I layer sono organizzati in gruppi, che si espandono e si comprimono con la freccia posta a sinistra del nome. La casella di spunta accanto a ciascun gruppo o layer attiva o disattiva la visualizzazione sulla mappa. I gruppi del progetto sono i seguenti:
 
-* DAMAGE - gruppo di layers dei risultati delle simulazioni di [modello-di-danno-economico-safer\_damage.md](../simulazioni-allagamento-pericolo-e-danno/modello-di-danno-economico-safer_damage.md "mention")
-* RAIN - gruppo di layers dei risultati delle simulazioni di [simulazione-allagamento-pluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md "mention")
-* RIVER - gruppo di layers dei risultati delle simulazioni di [simulazione-allagamento-fluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-fluviale.md "mention")
-* COAST - gruppo di layers dei risultati delle simulazioni di [simulazione-allagamento-costiero.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-costiero.md "mention")
-* Mitigation - gruppo di layers che contiene i vettoriali shapefile delle misure di mitigazione, quali barriere e serbatoi
-* Bluespots - gruppo di layers che contiene i vettoriali shapefile di:
-  * bluespots.labels - vettoriale delle depressioni dei sotto-bacini (watersheds.labels)
-  * stream - veootoriale degli "streams" ovvero line di flusso che idrologicamente connettono i diversi "Bluespots"
-  * watersheds.labels - vettoriale dei sotto-bacini idrologici
-* Digital Twin - gruppo di layer utilizzati e/o caricati nella fase di [creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse](../gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse/ "mention")
-  * layer DTM - relativo al Modello Digitale del Terreno
-  * layers di classe tessiturale  litologica (Sand e Clay)
-  * layer di infiltrazione ottenuto riclassificando uso del suolo
-  * layer foot print (sagoma) degli edifici - OSM o caricato da utente
-* Layer Mappe di Background
-* Google Map Hybrid o satellite
-* OSM
-* Stamen
+* **WMS** - gruppo dei servizi WMS (Web Map Service) di sfondo, organizzato in sottogruppi (ad esempio Quadri\_Unione\_LIDAR\_RER4, Inquadramento\_del\_Territorio, Sistema\_di\_Allertamento, Quadri\_conoscitivi, Pericolosità, Modello\_di\_Intervento)
+* **Events** (Eventi) - gruppo dei punti di rilascio fluviali (river point) definiti per le simulazioni fluviali ( _riverevent_)
+* **Rainfall** (Pioggia), **River** (Fiume) e **Coastal** (Costa) - gruppi dei risultati delle simulazioni di [simulazione-allagamento-pluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md "mention"), [simulazione-allagamento-fluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-fluviale.md "mention") e [simulazione-allagamento-costiero.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-costiero.md "mention"). Ogni simulazione eseguita genera un sottogruppo con il nome del lavoro (ad esempio RAIN140209) che contiene:
+  * **DMG\_** (ad esempio DMG\_RAIN140209) - layer vettoriale dei risultati del [modello-di-danno-economico-safer\_damage.md](../simulazioni-allagamento-pericolo-e-danno/modello-di-danno-economico-safer_damage.md "mention"), con legenda a classi di danno in euro (da 0.0€ - 1.0€ fino a 500.0 k€ - 2.5 M€)
+  * **WD\_** (ad esempio WD\_RAIN140209) - layer raster della profondità dell'acqua (Water Depth), con legenda in metri
+* **Mitigations** (Misure di mitigazione) - gruppo che contiene i layer vettoriali delle misure di mitigazione:
+  * **storagetank** - serbatoi
+  * **ground-modifications** (modifiche del terreno) - sottogruppo che contiene **wall** (muri e barriere) e **hole** (buche)
+* **Digital Twin** - gruppo dei layer utilizzati e/o caricati nella fase di [creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse](../gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse/ "mention"):
+  * **Preprocessing** (Pre-elaborazione) - sottogruppo dei layer generati dall'elaborazione preliminare del terreno:
+    * streams - vettoriale degli "streams", ovvero le linee di flusso che idrologicamente connettono i diversi "Bluespots"
+    * watersheds.labels - vettoriale dei sotto-bacini idrologici
+    * bluespots.labels - vettoriale delle depressioni dei sotto-bacini (watersheds.labels)
+    * LIDAR\_RER.bld - raster delle quote del terreno comprensivo degli edifici (DTM con edifici)
+  * LIDAR\_RER - layer relativo al Modello Digitale del Terreno (DTM)
+  * EMBANKMENTS\_RER - layer degli argini
+  * OVERTURE\_BUILDINGS - layer della sagoma (footprint) degli edifici, con legenda per classe d'uso
+  * **Lithology and Landuse** (Litologia e uso del suolo) - sottogruppo che contiene CLAY\_RER e SAND\_RER (classi tessiturali litologiche, argilla e sabbia), LANDUSE (uso del suolo) e inf\_rate (tasso di infiltrazione)
+* **basemaps** (Mappe di sfondo) - mappe di background: Stamen Toner Lite, Google Hybrid, Google Road, Google Satellite e OSM Standard (OpenStreetMap)
 
-<figure><img src="../.gitbook/assets/layers_destra.png" alt=""><figcaption></figcaption></figure>
+<div><figure><img src="../.gitbook/assets/01_barra-destra_pannello-layer-parte-alta.png" alt=""><figcaption><p>Pannello Layers (Layer)</p></figcaption></figure> <figure><img src="../.gitbook/assets/02_barra-destra_pannello-layer-parte-centrale.png" alt=""><figcaption><p>Pannello Layers (Layer)</p></figcaption></figure> <figure><img src="../.gitbook/assets/03_barra-destra_pannello-layer-parte-bassa.png" alt=""><figcaption><p>Pannello Layers (Layer)</p></figcaption></figure></div>
 
-Facendo clic con il pulsante destro del mouse su ciascun layer o relativo gruppo , l'utente può attivare alcune funzioni utili elencate nella figura&#x20;
+{% hint style="info" %}
+I risultati del danno economico sono contenuti nel gruppo di ciascuna simulazione, nel layer DMG\_.
 
-<figure><img src="../.gitbook/assets/image (84).png" alt=""><figcaption></figcaption></figure>
+Il badge (indicatore) **NEW** (Nuovo) segnala che una simulazione è stata eseguita e che i relativi risultati non sono ancora stati visualizzati.
+{% endhint %}
+
+### Menu del gruppo
+
+Facendo clic con il pulsante destro del mouse su un gruppo, si apre un menu che permette di:
+
+* modificare il nome del gruppo (icona matita)
+* Expand all (Espandi tutto) e Collapse all (Comprimi tutto) - espandere o comprimere tutti gli elementi contenuti nel gruppo
+* Up (Su) e Down (Giù) - modificare la posizione del gruppo nella lista
+* Remove group (Rimuovi gruppo) - rimuovere il gruppo dal progetto
+
+<figure><img src="../.gitbook/assets/04_barra-destra_menu-gruppo.png" alt=""><figcaption><p>Menù del gruppo</p></figcaption></figure>
+
+### Menu del layer
+
+Facendo clic con il pulsante destro del mouse su un layer, si apre un menu che permette di attivare alcune funzioni utili, elencate nella figura.
+
+<figure><img src="../.gitbook/assets/05_barra-destra_menu-layer.png" alt=""><figcaption><p>Menu del layer</p></figcaption></figure>
 
 In particolare è possibile:
 
-* modificare il nome del Lyer
-* ZOOM TO LAYER - zoomare sul layer selezionato
-* OPACITY - aumentare o diminuire la sua opacità
-* REMOVE LAYER rimuovere layer dal progetto
-* EXPORT - salvare su file il layer (Geotiff o Shapefile)
-* PROPERTIES - ispezionare e modificare  le sue proprietà.
+* modificare il nome del layer (icona matita)
+* Zoom To Layer (Zoom sul layer) - zoomare sul layer selezionato
+* Show contour (Mostra contorno) - voce presente per alcuni layer raster, ad esempio LIDAR\_RER
+* Opacity (Opacità) - aumentare o diminuire l'opacità del layer
+* Up (Su) e Down (Giù) - modificare la posizione del layer nella lista
+* Remove layer (Rimuovi layer) - rimuovere il layer dal progetto
+* Export (Esporta) - salvare su file il layer (ad esempio GeoTiff o Shapefile)
+* Export PDF (Esporta PDF) - salvare su file PDF la visualizzazione del layer
+* Properties (Proprietà) - ispezionare e modificare le proprietà del layer
 
-Attivando le PROPERTIES sul laye di interesse è possibile in particolare:
+Le voci disponibili possono variare in base al tipo di layer.
 
-* SOURCE - visualizzare i metadati del layer&#x20;
+Attivando Properties (Proprietà) sul layer di interesse, la finestra "Layer Properties" (Proprietà del layer) riporta le seguenti schede:
 
-<figure><img src="../.gitbook/assets/porperties_1.png" alt=""><figcaption></figcaption></figure>
+* **SOURCE** (Origine) - visualizzare i metadati del layer, tra cui percorso del file, tipo (raster o vector), semantica, sistema di riferimento, estensione e fonte del dato
 
-* SYMBOLOGY - modificare la scala di colori del layer raster o vettoriale
+<figure><img src="../.gitbook/assets/06_barra-destra_properties-source.png" alt=""><figcaption><p>Proprietà del layer - Source (Origine)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/properties_symbology.png" alt=""><figcaption></figcaption></figure>
+* **SYMBOLOGY** (Simbologia) - modificare la scala di colori del layer raster (Color ramp, valori minimo e massimo, Clamping, stili predefiniti) o la simbologia a classi del layer vettoriale (tipo di rappresentazione Categorized, Categorizzata, oppure Graduated, Graduata)
 
-<figure><img src="../.gitbook/assets/properties_symbologiy_vector.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/07_barra-destra_properties-symbology-raster.png" alt=""><figcaption><p>Proprietà del layer raster - Symbology (Simbologia)</p></figcaption></figure>
 
-* LABEL (solo per file vettoriali) che permette la visualizzazione di un'etichetta descrittiva di un attributo, visualizzata sulla mappa.
+<figure><img src="../.gitbook/assets/08_barra-destra_properties-symbology-vettoriale.png" alt=""><figcaption><p>Proprietà del layer vettoriale - Symbology (Simbologia)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/label.png" alt=""><figcaption></figcaption></figure>
+* **LABELS** (Etichette), solo per i layer vettoriali - permette la visualizzazione sulla mappa di un'etichetta descrittiva di un attributo, tramite l'opzione Enable Single Label (Abilita etichetta singola)
 
+<figure><img src="../.gitbook/assets/09_barra-destra_properties-labels.png" alt=""><figcaption><p>Proprietà del layer vettoriale - Labels (Etichette)</p></figcaption></figure>
+
+Le modifiche alla simbologia si confermano con APPLY (Applica) e la finestra si chiude con CLOSE (Chiudi).
