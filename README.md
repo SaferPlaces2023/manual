@@ -1,5 +1,5 @@
 ---
-description: Versione  v0.2.194 del 20/05/2026
+description: Versione  v0.2.371 del 01/12/2026
 cover: .gitbook/assets/Asset 10.jpg
 coverY: 0
 layout:
@@ -7,6 +7,7 @@ layout:
   cover:
     visible: true
     size: hero
+    mask: none
   title:
     visible: true
   description:
@@ -23,13 +24,15 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # 👋 MANUALE SAFERPLACES PLATFORM
 
 ## Introduzione
 
-[SaferPlaces](https://www.saferplaeces.co) è una piattaforma cloud di nuova generazione che si distingue nel panorama delle soluzioni tecnologiche per la gestione del rischio alluvionale.&#x20;
+[SaferPlaces](https://www.saferplaeces.co) è una piattaforma cloud di nuova generazione che si distingue nel panorama delle soluzioni tecnologiche per la gestione del rischio alluvionale.
 
 Combinando avanzate tecnologie digitali con approfondite analisi idrologiche, SaferPlaces mira a fornire una "Flood Risk Intelligence" altamente accurata e personalizzabile, indispensabile per la prevenzione e la gestione dei disastri naturali legati all'acqua.
 
@@ -47,24 +50,18 @@ La piattaforma cloud SaferPlaces è un servizio SaaS (Software as a Service) pro
 Dispone di un'interfaccia grafica utente (GUI - Graphic User Interface) dedicata, che permette di generare, eseguire e visualizzare scenari di rischio e danno da alluvione per aree specifiche di interesse.
 {% endhint %}
 
-
-
 {% hint style="info" %}
 Questo Manuale d'uso illustra le caratteristiche principali della piattaforma, evidenziando la semplicità con cui gli utenti possono effettuare simulazioni per valutare la pericolosità e i danni causati da alluvioni.
 
-Di seguito, troverai informazioni dettagliate su tutte le funzioni e strumenti disponibili.
+Di seguito sono riportate informazioni dettagliate su tutte le funzioni e gli strumenti disponibili.
 
 Inoltre, il servizio è estremamente flessibile e può essere esteso con funzioni personalizzate su richiesta dei clienti.
-
-
 {% endhint %}
-
-
 
 <figure><img src=".gitbook/assets/Portatile_3_milano.png" alt=""><figcaption><p>SaferPlaces Platform</p></figcaption></figure>
 
 {% hint style="info" %}
-SAFERPLACES VIDEO TEASER&#x20;
+SAFERPLACES VIDEO TEASER
 {% endhint %}
 
 {% embed url="https://youtu.be/JJK11Pap200" %}
@@ -72,8 +69,6 @@ SAFERPLACES VIDEO TEASER&#x20;
 {% hint style="warning" %}
 Una volta registrato e ricevuto le credenziali per accedere a SaferPlaces, l'utente dovrebbe attivare il gemello digitale della città o area d'interesse, a meno che non sia già stato fatto dal team di SaferPlaces. In questo modo, sarà possibile eseguire gli scenari di simulazione di alluvioni desiderati.
 {% endhint %}
-
-
 
 {% content-ref url="creazione-utente-e-login/registrazione-e-attivazione-utente.md" %}
 [registrazione-e-attivazione-utente.md](creazione-utente-e-login/registrazione-e-attivazione-utente.md)
