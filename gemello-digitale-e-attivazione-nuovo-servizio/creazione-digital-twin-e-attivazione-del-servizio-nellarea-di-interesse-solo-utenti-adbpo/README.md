@@ -1,4 +1,5 @@
 ---
+hidden: true
 cover: ../../.gitbook/assets/Asset 10.jpg
 coverY: 0
 layout:

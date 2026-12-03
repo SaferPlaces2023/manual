@@ -47,7 +47,7 @@ Gli strumenti specifici per le simulazioni di allagamento sono i seguenti:
 
 <figure><img src="../.gitbook/assets/05_barra-superiore_menu-dtm-editings-tools.png" alt=""><figcaption></figcaption></figure>
 
-* Strumento denominato “_Draw river event_” (Disegna evento fluviale), per disegnare e localizzare i punti di rilascio fluviali ( [simulazione-allagamento-fluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-fluviale.md "mention"))
+* Strumento denominato “_Draw river event_” (Disegna evento fluviale), per disegnare e localizzare i punti di rilascio fluviali ( [simulazione-allagamento-fluviale](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-fluviale/ "mention"))
 * Strumento denominato “_Draw storage tank_” (Disegna serbatoio), per disegnare opzioni di mitigazione come una cisterna/serbatoio d'acqua ( [misure-di-mitigazione-del-rischio-di-alluvione.md](../misure-di-mitigazione/misure-di-mitigazione-del-rischio-di-alluvione.md "mention"))
 * Strumento denominato “_Infiltration Rate_” (Tasso di infiltrazione), per modificare il tasso di infiltrazione del terreno ( [misure-di-mitigazione-del-rischio-di-alluvione.md](../misure-di-mitigazione/misure-di-mitigazione-del-rischio-di-alluvione.md "mention"))
 

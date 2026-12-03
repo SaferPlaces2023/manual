@@ -195,28 +195,4 @@ Dopo il lancio, il Pannello di Controllo visualizzerà l'esecuzione del processo
 
 </details>
 
-## Esempio di simulazione pluviale pioggia uniforme con SAFER
-
-{% embed url="https://drive.google.com/open?id=1uLE_G6aEek9T6H49Zs5TXAfltNfbtoVb&usp=drive_fs" %}
-
-## Esempio di simulazione pluviale pioggia non uniforme con SAFER
-
-{% embed url="https://drive.google.com/open?id=1PnqEcQY3OxSbL4zjLkJH9tE2ihTJObsg&usp=drive_fs" %}
-
-## Esempio di simulazione pluviale con Storage Tank
-
-{% embed url="https://drive.google.com/open?id=1aRcVm58KGtN7-KWEy9y06h-qdiCVclN8&usp=drive_fs" %}
-
-## Esempio di simulazione pluviale con Modifica Infiltrazione
-
-{% embed url="https://drive.google.com/open?id=1uAfjjMyb7TrVAHRHZaQdvY-CEnOUBUjG&usp=drive_fs" %}
-
-## Esempio di simulazione pluviale - Modello UNTRIM
-
-Part 1
-
-{% embed url="https://drive.google.com/file/d/17EsakehC2pH7954xikSBDWlIpLVDqbPr/view?usp=sharing" %}
-
-Part2
-
-{% embed url="https://drive.google.com/open?id=17HtQzcBDqB26EA3jnpWu_scpBxEe4PZj&usp=drive_fs" %}
+##
