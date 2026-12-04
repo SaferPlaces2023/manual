@@ -1,26 +1,23 @@
 # 🏖️ Simulazione Allagamento Costiero
 
-INella sezione “_Coastal scenario_” (scenario costiero) gli utenti possono creare e definire uno scenario di allagamento costiero basato su un livello del mare estremo specifico, misurato in metri, combinando i seguenti fattori:
+Nella sezione "_Coastal scenario_" (Scenario costiero) è possibile creare e definire uno scenario di allagamento costiero basato su un livello del mare estremo (Extreme Sea Level, ESL) specifico, misurato in metri rispetto al livello medio del mare, e sul suo andamento nel tempo, combinando i seguenti fattori:
 
-* Livello di Marea
-* Livello da Storm Surge
-* Livello da "Wave Run Up"
+* Livello di Marea (Tide)
+* Livello da Storm Surge (Sovralzo meteorologico)
 
 <figure><img src="../../.gitbook/assets/ESL.png" alt=""><figcaption></figcaption></figure>
 
-## COASTAL: -SIMULAZIONE ALLAGAMENTO COSTIERO
+## COASTAL - SIMULAZIONE ALLAGAMENTO COSTIERO
 
-La procedura guidata -Wizard si articola nei seguenti step:
+Per avviare la procedura si apre la scheda **Source Scenarios** (Scenari sorgente) della barra laterale sinistra e si clicca sulla voce **COASTAL** (Costa), che segue le voci **RAINFALL** (Pioggia) e **RIVER** (Fiume).
+
+Il Wizard (procedura guidata) "Coastal scenario" (Scenario costiero) accompagna l'utente nella definizione dei dati e dei parametri di input attraverso quattro passi: **1-ESL** (Livello del mare estremo), **2-MODIFICATIONS** (Modifiche del terreno), **3-MODEL** (Modello) e **4-NOTE** (Note). I passi 3 e 4 sono facoltativi (Optional).
 
 <details>
 
 <summary>Nome Simulazione</summary>
 
-L'utente può modificare il nome della simulaizone editando liberamente il nome che viene assegnato automaticamente. Si consiglia di utilizzare un nome composto da caratteri standard e numeri senza uso dello spazio e/o simboli.
-
-<img src="../../.gitbook/assets/COAST_NAME.png" alt="" data-size="original">
-
-
+In alto nel Wizard, accanto all'indicazione "Coastal scenario" (Scenario costiero), il campo **job name** (nome del lavoro) riporta il nome assegnato automaticamente alla simulazione (ad esempio COAST105830). L'utente può modificarlo: si consiglia di utilizzare caratteri standard e numeri senza spazi o simboli.
 
 </details>
 
@@ -28,86 +25,105 @@ L'utente può modificare il nome della simulaizone editando liberamente il nome 
 
 <summary>Extreme Sea Level (1-ESL)</summary>
 
-Il primo step consiste nella definizione del livello del mare ovvero Extreme Sea Level (ESL) in metri, si tratta di una quota definita rispetto al livello del medio mare.\
-In aggiunta alla quota in caso si voglia procedere con una simulazione di modellistica idrodinamica occorre anche definire la durata temporale in ore  del livello ESL che si intende simulare.
+Il primo passo, **1-ESL**, richiede la definizione dell'evento di livello del mare estremo ("Set the extreme sea level event", Impostare l'evento di livello del mare estremo). Si definiscono due valori:
 
-<img src="../../.gitbook/assets/1_ESL.png" alt="" data-size="original">
+* **Extreme sea water level** (Livello estremo dell'acqua marina, indicato come "Sea level"): quota in metri (m) definita rispetto al livello medio del mare, con valore iniziale di 2.84 m;
+* **Total duration of the event** (Durata totale dell'evento, indicata come "Duration"): durata in ore (h), con valore iniziale di 6 h.
 
-</details>
+Sotto i due valori il grafico "Sea level (m) over 6 hours" (Livello del mare in metri nell'arco delle 6 ore) mostra l'andamento del livello del mare, che si può modificare trascinando i punti ("drag the points to edit"). Le tre schede sopra il grafico permettono di scegliere la forma dell'andamento:
 
-<details>
+* **CONSTANT** (Costante): livello del mare costante per tutta la durata dell'evento;
+* **STORM SURGE** (Sovralzo meteorologico): andamento a campana, con il picco a metà della durata dell'evento;
+* **TIDE** (Marea): andamento di marea, a campana più arrotondata, con salita e discesa graduali e il picco a metà della durata dell'evento.
 
-<summary>Pendenza della spiaggia (2-BEACH)</summary>
+{% hint style="warning" %}
+La piattaforma segnala che la durata dell'evento e l'idrogramma del livello del mare sono ignorati dal modello safer-coast ("The event duration and the sea level hydrogram are ignored by the safer-coast model"). Tali informazioni sono quindi utili con il modello idrodinamico UnTrim.
+{% endhint %}
 
-In questo secondo step, l'utente definisce la pendenzza della spiaggia espressa cone Tangente dell'angolo (alfa) in gradi. Questa opzione consenti di attenuare l'avanzamento del livello del mare da propagare ipotizzando di generare un DTM virtuale pari al max tra il Valore reale del DTM e il valore di un piano inclinato con pendenza alfa a partire dalla linea di costa. (ref.[https://nhess.copernicus.org/articles/16/181/2016/](https://nhess.copernicus.org/articles/16/181/2016/))
-
-<img src="../../.gitbook/assets/2_BEACH.png" alt="" data-size="original">
-
-</details>
-
-<details>
-
-<summary>Barriere Fisiche (3-BARRIERS)</summary>
-
-In questo step, l'utente può inserire una o più barriere fisiche sulla mappa del dominio di calcolo per arginare scenari di allagamento costiero.
-
-Per attivare lo strumento di modifica delle barriere fisiche, cliccare sul pulsante "NEW". Si avvierà lo strumento "_Draw Barrier_, lo stesso presente nella [barra-superiore.md](../../saferplaces-interfaccia-gui-web/barra-superiore.md "mention").
-
-<img src="../../.gitbook/assets/3_BARRIERS.png" alt="" data-size="original">
-
-Una volta attivato, l'utente può aggiungere una nuova barriera cliccando con il tasto destro e selezionando "NEW" dal menu a tendina.
-
-
-
-
+<figure><img src="../../.gitbook/assets/01_Coastal_1-ESL.png" alt=""><figcaption><p>1-ESL: livello del mare estremo, durata dell'evento e grafico del livello del mare.</p></figcaption></figure>
 
 </details>
 
 <details>
 
-<summary>Modello di Calcolo (4-MODEL)</summary>
+<summary>Modifiche del terreno (2-MODIFICATIONS)</summary>
 
-In questa sezione del Wizard l'utente ha la possibilità di&#x20;
+Il secondo passo permette di scegliere le modifiche del terreno (Ground Modification) da includere nella simulazione, come ad esempio muri e barriere per arginare gli scenari di allagamento costiero. Alla voce "Select ground modifications to simulate with" (Selezionare le modifiche del terreno con cui simulare) compare l'elenco degli elementi già disegnati nel progetto: i muri (**Wall**) con la rispettiva altezza e le buche (**Holes**) con il rispettivo volume. Se non è stato ancora disegnato alcun elemento compare il messaggio "No ground modification found" (Nessuna modifica del terreno trovata) e si può proseguire senza modifiche.
 
-1. Selezionare il modello di Allagamento (Hazard)
-2. Attivare il calcolo del Dannno Economico (Damage)
+Sotto l'elenco sono disponibili due pulsanti:
 
-I modelli di allagamento Costiero disponibili sono:&#x20;
+* **NEW WALL** (Nuovo muro): per disegnare un nuovo muro;
+* **NEW HOLE** (Nuova buca): per disegnare una nuova buca.
 
-* [safer\_coast.md](../modelli-di-allagamento-hazard-saferplaces/safer_coast.md "mention") - Modello raster-based bath-tube&#x20;
-* [untrim.md](../modelli-di-allagamento-hazard-saferplaces/untrim.md "mention") - Modello Idrodinamico 2D
+Le modalità di disegno e i parametri di muri e buche sono descritti nella pagina [modifica-del-terreno-ground-modification.md](../modifica-del-terreno-ground-modification.md "mention").
 
-L'opzione di default è sempre il modello [safer\_coast.md](../modelli-di-allagamento-hazard-saferplaces/safer_coast.md "mention")
-
-Nel caso si selezioni il modello [untrim.md](../modelli-di-allagamento-hazard-saferplaces/untrim.md "mention") occorre definire i seguenti parametri "Settings" cliccando sul task dedicato.&#x20;
-
-* Slider - Durata della Simulazione in ore (h) -Tmax - Max time of simulation
-* Slider - Coefficiente di scabrezza Manning  -Manning Coefficient
-* Slider - Cella di calcolo in numero di pixel -nl - The number of pixel for each element side&#x20;
-* Slider - Tempo di integrazione numerico  (min) -Delta T - Time simulation step
-* Slider - Frequenza Stampa Output  (min) -Ti - Time shoot interval
-
-L'attivazione del modello di calcolo del Danno Economico procede spuntando il check-box "Apply Damage"
+<figure><img src="../../.gitbook/assets/02_Coastal_2-MODIFICATIONS.png" alt=""><figcaption><p>2-MODIFICATIONS: selezione delle modifiche del terreno da simulare.</p></figcaption></figure>
 
 </details>
 
 <details>
 
-<summary>Definizione dei parametri del modello di calcolo</summary>
+<summary>Modello di Calcolo (3-MODEL)</summary>
 
-Modello UNTRIM - Nel caso si sia selezionato il modello idrodinamico [untrim.md](../modelli-di-allagamento-hazard-saferplaces/untrim.md "mention") occorre specificare alcuni parametri molto importati di simulazione selezionando con gli slider i valori.
+In questa sezione del Wizard l'utente ha la possibilità di:
 
-* Durata della Simulazione in ore (h) - il valore da selezionare corrisponde alla durata dell'evento che si vuole simulare, ad esempio se l'evento di rilascio fluviale dura 2h la durata della simulazione deve essere maggiore o uguale alla durata dell'evento
-* Manning Coefficient (adim) - coefficiente di attrito di Manning che viene ipotizzato uniforme nel dominio di calcolo. Valore Consigliato 0.2
-* nl (m) - Dimensione della cella di calcolo quadrata definita come numero dei pixel in metri. Ad esempio se si seleziona 50 e il lidar del dominio ha una risoluzione di 2 m allora la dimensione della cella è pari a 100m. In questo caso nel caso di Lidar a risoluzione 1/2 si consigli un valore tra 20 e 50. La dimensione della cella di calcolo influisce sul numero totale delle celle di calcolo in funzione anche della estensione del dominio. Il numero totale influisce a sua volta sul tempo di calcolo. Si consiglia rimanere al di sotto delle 20000 celle nell'intero dominio per avere tempi di calcolo contenuti (3 minuti per ogni ora di simulazione )
-* Delta T - Passo di imntegrazione numerico (sec) - Si consiglia di selezionare il passo di integrazione pari a 6 secondi.
-* Ti - Time Shot Interval (min) - Qui si definisce l'intervallo temporale di produzione degli output
+1. Selezionare il modello idraulico di Allagamento (Hazard), alla voce "Select the hydraulic model" (Selezionare il modello idraulico);
+2. Attivare il calcolo del Danno Economico (Damage), alla voce "Select the damage model" (Selezionare il modello di danno), tramite l'interruttore **Apply damage** (Applica danno).
 
-<img src="../../.gitbook/assets/image (71).png" alt="" data-size="original">
+I modelli di allagamento Costiero disponibili sono:
 
-<img src="../../.gitbook/assets/image (72).png" alt="" data-size="original">
+[safer\_coast.md](../modelli-di-allagamento-hazard-saferplaces/safer_coast.md "mention") - Modello semplificato di allagamento costiero, che simula l'impatto del livello del mare estremo sulle aree costiere
 
+[untrim.md](../modelli-di-allagamento-hazard-saferplaces/untrim.md "mention") - Modello Idrodinamico 2D più dettagliato, che considera la dinamica di propagazione dell'allagamento nel tempo
 
+Selezionando uno dei due modelli compare il riquadro **Settings** (Impostazioni), in cui definire i parametri descritti nella sezione dedicata, più avanti in questa pagina.
+
+L'attivazione del modello di calcolo del Danno Economico procede attivando l'interruttore "Apply damage" (Applica danno), che stima il danno economico a edifici e beni a partire dalla profondità dell'acqua simulata.
+
+<figure><img src="../../.gitbook/assets/03_Coastal_3-MODEL_SaferCoast.png" alt=""><figcaption><p>3-MODEL: scelta del modello idraulico (SaferCoast o UnTrim) e del modello di danno.</p></figcaption></figure>
+
+</details>
+
+<details>
+
+<summary>Note (4-NOTE)</summary>
+
+In questa sezione del Wizard, alla voce "Add a note to describe this simulation" (Aggiungere una nota per descrivere la simulazione), la piattaforma mostra la **Simulation Note** (Nota della simulazione) generata automaticamente a partire dalle impostazioni scelte. La nota riassume:
+
+* il tipo di simulazione ("Coastal flooding", allagamento costiero) e l'utente che la esegue;
+* il terreno (**Terrain**): il DEM utilizzato;
+* il mare (**Sea**): il livello del mare estremo (ad esempio "Extreme sea level of 2.84 m");
+* il modello (**Model**) con cui viene eseguito il calcolo (ad esempio "Computed with the 'safer\_coast' model").
+
+L'utente, tramite il pulsante **EDIT NOTE** (Modifica nota), può aggiungere o togliere dettagli descrittivi alla nota, entro il limite di 1024 caratteri.
+
+<figure><img src="../../.gitbook/assets/04_Coastal_4-NOTE.png" alt=""><figcaption><p>4-NOTE: nota automatica della simulazione e pulsante RUN.</p></figcaption></figure>
+
+</details>
+
+<details>
+
+<summary>Definizione dei parametri del modello di calcolo, da definirsi in: Modello di calcolo (3-MODEL)</summary>
+
+**Modello SaferCoast:** selezionando il modello SaferCoast il riquadro **Settings** (Impostazioni) propone due opzioni, inizialmente disattivate, che permettono di tenere conto della pendenza della spiaggia:
+
+* **Enable Tan(α)** (Abilita Tan(α)): attiva la pendenza media della spiaggia, espressa come tangente dell'angolo α ("Tan(α) - mean angle of beach", valore iniziale 0.002). Se abilitata, tale pendenza sovrascrive il DEM dove il DEM è più basso. Questa opzione consente di attenuare l'avanzamento del livello del mare, ipotizzando un DTM virtuale pari al massimo tra il valore reale del DTM e il valore di un piano inclinato con pendenza α a partire dalla linea di costa (ref. [https://nhess.copernicus.org/articles/16/181/2016/](https://nhess.copernicus.org/articles/16/181/2016/));
+* **Enable Cotg(β)** (Abilita Cotg(β)), alla voce **Metodo Perini**: attiva il parametro Cotg(β) (valore iniziale 0.002).
+
+<figure><img src="../../.gitbook/assets/05_Coastal_3-MODEL_SaferCoast_impostazioni.png" alt=""><figcaption><p><em>Impostazioni del modello SaferCoast: Tan(α) e Cotg(β).</em></p></figcaption></figure>
+
+**Modello UnTrim:** se si sceglie il modello idrodinamico UnTrim, nel riquadro **Settings** (Impostazioni) è possibile scegliere un preset (Preset for Untrim simulation parameters, cioè parametri predefiniti di simulazione): **SLOW** (Lento), **MEDIUM** (Medio), **FAST** (Veloce) oppure **CUSTOM** (Personalizzato). Con CUSTOM i parametri si definiscono tramite gli slider seguenti:
+
+* **tmax - Max time of simulation** (Durata massima della simulazione, in ore, da 1 h a 48 h; valore iniziale 10 h): selezionare una durata pari o superiore a quella dell'evento di livello del mare che si vuole simulare.
+* **Manning Coefficient** (Coefficiente di Manning, adimensionale; valore iniziale 0.06): coefficiente di attrito uniforme ipotizzato nel dominio di calcolo. Il valore è indicato con la dicitura "smaller is faster" (un valore più piccolo rende il calcolo più veloce) e accompagnato dalla descrizione del tipo di superficie corrispondente (ad esempio "Rocky, mountain streams", torrenti rocciosi di montagna, intervallo 0.03-0.06). L'interruttore **Set Manning Coefficient** (Imposta il coefficiente di Manning) consente di definire il valore.
+* **nl - The number of pixel for each element side** (Numero di pixel per ogni lato dell'elemento, da 5 a 100; valore iniziale 50): la cella di calcolo è formata da nl x nl pixel. Per esempio, scegliendo 50 con una risoluzione Lidar di 2 m si ottiene una cella di 100 m; la piattaforma riporta il numero totale di celle e la loro dimensione (ad esempio "Total of 990 grid cells of size 100m x 100m", cioè 990 celle di 100 m x 100 m). Per Lidar a risoluzione 1-2 m, si consigliano valori tra 20 e 50. La dimensione della cella influisce sul numero totale di celle, che a sua volta incide sul tempo di calcolo. Si consiglia di mantenere le celle sotto le 20.000 per tempi di calcolo gestibili (3 minuti per ogni ora di simulazione).
+* **Delta T - Time simulation step** (Passo di integrazione numerico, da 6 secondi a 15 minuti; valore iniziale 30 secondi): un passo più piccolo rende la simulazione più precisa ma più lenta.
+* **Ti - Time shoot interval** (Intervallo di tempo per gli output, da 1 minuto a 3 ore; valore iniziale 3600 secondi): definisce l'intervallo con cui vengono prodotti gli output. La piattaforma indica il numero di risultati ottenuti (ad esempio "A shoot of simulation is made every 3600s for a total of 10 shoots", cioè un salvataggio ogni 3600 secondi per un totale di 10 salvataggi).
+* **Interpolation (IDW)** (Interpolazione IDW, ovvero Inverse Distance Weighting, pesatura inversa della distanza): l'interruttore **Apply interpolation** (Applica interpolazione), inizialmente disattivato, permette di interpolare i risultati della simulazione con questo metodo.
+
+In fondo al riquadro un **Summary** (Riepilogo) riassume i parametri scelti (Tmax, Manning, nl, Delta T, Ti, Interpolation IDW e Damage model) e indica il **tempo previsto per la simulazione** ("Expected time for simulation", ad esempio 6 minuti). Il valore di Tmax può essere modificato anche direttamente dal riepilogo con i pulsanti + e -.
+
+<figure><img src="../../.gitbook/assets/06_Coastal_3-MODEL_UnTrim.png" alt=""><figcaption><p><em>Impostazioni del modello UnTrim: preset, parametri e riepilogo.</em></p></figcaption></figure>
 
 </details>
 
@@ -115,22 +131,12 @@ Modello UNTRIM - Nel caso si sia selezionato il modello idrodinamico [untrim.md]
 
 <summary>Attivazione Calcolo del Danno Economico - DAMAGE</summary>
 
-Nella procedura guidata alla pagina "Model" è possibile attivare il calcolo del danno economico per ciascun edificio inserito.
+Nel passo "3-MODEL" della procedura guidata è possibile attivare il calcolo del danno economico per ogni edificio inserito, tramite l'interruttore **Apply damage** (Applica danno).
 
-Il calcolo del Danno Economico viene eseguito in prima analisi applicando le seguenti ipotesi:
+Il calcolo del danno economico viene eseguito inizialmente con le seguenti ipotesi:
 
-1. Tutti gli edifici cono considerati residenziali con un curva di vulnerabilità residenziale
-2.  Valore dell'edificio pari a 1000 euro/mq<br>
-
-    <figure><img src="../../.gitbook/assets/image (69).png" alt=""><figcaption></figcaption></figure>
-
-</details>
-
-<details>
-
-<summary>Inserimento metadati e descrizione della simulazione generata (5-NOTE)</summary>
-
-Cliccando sul pulsante EDIT l'utente può attivare una casella di testo dove inserire metadati e dettagli descrittivi della simulazione che ha appena creato.Cliccando sul pulsante
+1. Tutti gli edifici sono considerati residenziali, utilizzando una curva di vulnerabilità residenziale.
+2. Valore dell'edificio fissato a 1000 euro/mq.
 
 </details>
 
@@ -138,29 +144,9 @@ Cliccando sul pulsante EDIT l'utente può attivare una casella di testo dove ins
 
 <summary>RUN SIMULAZIONE</summary>
 
-Cliccando sul pulsante RUN l'utente attiva l'esecuzione della simulazione creata.\
-Dopo l'avvio sul pannello Control Panel si aggiungerà l'esecuzione del processo attivato con indicazione dello stato di avanzamento.
+Cliccando sul pulsante **RUN** (Esegui) dell'ultimo passo, 4-NOTE, l'utente attiva l'esecuzione della simulazione creata. Con il pulsante **BACK** (Indietro) si torna al passo precedente e con **CANCEL** (Annulla) si chiude il Wizard senza avviare la simulazione.\
+Dopo il lancio, il Pannello di Controllo (Control Panel) visualizzerà l'esecuzione del processo con lo stato di avanzamento.
 
 <img src="../../.gitbook/assets/control_panel.png" alt="" data-size="original">
 
 </details>
-
-
-
-## Video Aggiunta e Editing Barriere Fisiche
-
-
-
-{% embed url="https://drive.google.com/open?id=1CutMe9J1-tGv_QXbHKZ4MckqWIDUigtn&usp=drive_fs" %}
-
-## Esempio di simulazione costiera con SAFER\_COAST
-
-
-
-{% embed url="https://drive.google.com/open?id=1YcohbFBRT1Gc-Payj4qpRtB8RmLoxCEq&usp=drive_fs" %}
-
-## Esempio di simulazione costiera con BARRIERE
-
-
-
-{% embed url="https://drive.google.com/open?id=1g6_S0NKoTwKo-ISxaXsJxn0DfGbo6WNU&usp=drive_fs" %}
