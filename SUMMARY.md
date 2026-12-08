@@ -86,3 +86,9 @@
 
 * [Introduzione e Obiettivi](tutorial/introduzione-e-obiettivi.md)
 * [Modulo 1](tutorial/modulo-1.md)
+* [Percorso del tutorial: simulare un allagamento](tutorial/percorso-del-tutorial.md)
+* [Modulo 2 – Area di studio e Digital Twin](tutorial/modulo-2-area-di-studio-e-digital-twin.md)
+* [Modulo 3 – Simulare una rotta arginale con UNTRIM](tutorial/modulo-3-rotta-arginale-untrim.md)
+* [Modulo 4 – Simulazioni rapide con SaferRain](tutorial/modulo-4-saferrain-fill-and-spill.md)
+* [Modulo 5 – Leggere i risultati ed esercizio Traversara](tutorial/modulo-5-risultati-ed-esercizio-traversara.md)
+* [Modulo 6 – Simulazioni avanzate: UNTRIM e swclone](tutorial/modulo-6-untrim-e-swclone.md)

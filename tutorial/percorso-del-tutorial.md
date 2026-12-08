@@ -1,0 +1,39 @@
+---
+description: >-
+  Il percorso pratico per imparare a simulare un allagamento con SaferPlaces,
+  passo per passo.
+---
+
+# Percorso del tutorial: simulare un allagamento
+
+Dopo l'introduzione e il Modulo 1 (account, interfaccia, primo progetto), questi moduli ti accompagnano in un esercizio completo: dalla creazione dell'area di studio fino alla lettura dei risultati di una simulazione di allagamento.
+
+Usiamo due eventi reali del 2024 in Emilia-Romagna: la rotta del **Crostolo** (ottobre 2024) come esempio guidato e la rotta della **Traversara** sul Lamone (settembre 2024) come esercizio da svolgere da soli.
+
+<figure><img src="../.gitbook/assets/infografica-01-percorso.png" alt="Il percorso del tutorial in 4 passi"><figcaption><p>Il percorso del tutorial in 4 passi</p></figcaption></figure>
+
+| Modulo                                                                                                  | Cosa impari                                                                                                           | Durata indicativa |
+| ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| [Modulo 2 – Area di studio e Digital Twin](modulo-2-area-di-studio-e-digital-twin.md)                   | Creare il progetto, scegliere un dominio adatto al 2D, verificare il numero di celle                                  | 20 min            |
+| [Modulo 3 – Simulare una rotta arginale con UNTRIM](modulo-3-rotta-arginale-untrim.md)                  | Stimare il volume di breccia, posizionare il punto di rilascio, impostare e lanciare UNTRIM                           | 40 min            |
+| [Modulo 4 – Simulazioni rapide con SaferRain](modulo-4-saferrain-fill-and-spill.md)                     | Usare il metodo Fill & Spill per una rotta e per una pioggia, e lo strumento Bluespots                                | 30 min            |
+| [Modulo 5 – Leggere i risultati ed esercizio Traversara](modulo-5-risultati-ed-esercizio-traversara.md) | Animazione, mappe dei massimi, Section, Identify, export e stima del danno; esercizio finale e soluzione dei problemi | 45 min            |
+| [Modulo 6 – Simulazioni avanzate: UNTRIM e swclone](modulo-6-untrim-e-swclone.md)                       | Rifare la rotta della Traversara con swclone a celle da 10 m, da riga di comando, app locale o API                    | 60 min            |
+
+## Prima di iniziare
+
+* Un account SaferPlaces attivo (vedi [Registrazione e Attivazione Utente](https://manual.saferplaces.co/creazione-utente-e-login/registrazione-e-attivazione-utente)).
+* Per gli esempi di questo tutorial: accesso all'istanza regionale [saferplaces.regione-emilia.romagna.it](https://saferplaces.regione-emilia.romagna.it/), che scarica in automatico DTM, edifici e argini della Regione. Con l'istanza generale la procedura è la stessa, ma i layer del Digital Twin vanno caricati come descritto in [Creazione Digital Twin](https://manual.saferplaces.co/gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse).
+* Il foglio di calcolo `rotturaargini.xlsx` (stima del volume di breccia) e i video di ciascun passo, disponibili nella cartella dei materiali del tutorial.
+
+{% hint style="info" %}
+I valori numerici usati negli esempi (dimensione delle celle, passo temporale, durata del rilascio) sono scelti per far girare le simulazioni in pochi minuti durante un corso. Non sono i valori da usare per uno studio idraulico di dettaglio: in ogni modulo trovi indicato come cambiarli.
+{% endhint %}
+
+## Le cinque regole da ricordare
+
+1. Dominio piccolo e a valle del punto di rilascio, sotto le **20.000 celle**.
+2. Volume di breccia dalla Direttiva: `q_max` da P, L<sub>b</sub> e Q<sub>max</sub>, poi moltiplicato per la durata del rilascio.
+3. Punto di breccia **sul lato campagna**, lontano dal corpo arginale.
+4. Celle grandi solo per test rapidi: gli argini richiedono griglie fini su domini piccoli.
+5. **SaferRain** per lo screening, **UNTRIM** per la dinamica dell'allagamento.
