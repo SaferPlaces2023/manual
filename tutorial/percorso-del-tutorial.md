@@ -22,6 +22,7 @@ Usiamo due eventi reali del 2024 in Emilia-Romagna: la rotta del **Crostolo** (o
 | [Modulo 7 – Allagamento costiero con Safer\_COAST](modulo-7-allagamento-costiero-safer-coast.md)        | Simulare una mareggiata sul litorale ravennate, confrontare gli scenari PGRA, attenuare l'ingressione e valutare una duna                                                    | 40 min            |
 | [Modulo 8 – Mareggiata a Rimini con SWClone](modulo-8-mareggiata-rimini-swclone.md)                     | Simulare con SWClone un mare che sale fino a 2 m in 6 ore sul lungomare di Rimini e valutare barriere da 3 m su lungomare e porto canale                                     | 40 min            |
 | [Modulo 9 – Rotta arginale a Faenza con SWClone](modulo-9-rotta-arginale-faenza-swclone.md)             | Simulare con SWClone una rotta del Lamone alla confluenza con il Marzeno: idrogramma di rilascio su 4 ore, punto fuori dall'alveo, allagamento del quartiere di via Renaccio | 30 min            |
+| [Modulo 10 – Mappare un'alluvione dal satellite con SaferSat](modulo-10-safersat-conselice.md)          | Ricavare da Sentinel-1 le aree allagate e il tirante stimato a Conselice (maggio 2023) e confrontare le acquisizioni del 22 e 23 maggio                                      | 20 min            |
 
 ## Prima di iniziare
 
