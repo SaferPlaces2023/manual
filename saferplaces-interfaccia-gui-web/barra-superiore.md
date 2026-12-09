@@ -4,11 +4,13 @@ icon: pen-ruler
 
 # Barra superiore
 
-Nell'header superiore, in alto a sinistra e accanto al logo SaferPlaces, è riportato il nome del progetto. Sulla destra della barra degli strumenti è presente la casella "_Search_ (Cerca)" per la ricerca di indirizzi e località.
+Nell'header superiore, in alto a sinistra e accanto al logo SaferPlaces, è riportato il nome del progetto, preceduto dalla freccia **Back to My Projects** (Torna ai miei progetti), che riporta alla pagina My Projects. Sulla destra della barra degli strumenti è presente la casella "_Search_ (Cerca)" per la ricerca di indirizzi e località.
 
 <figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FvYLuPdHJ71ShGX8ZWOEu%2F02_barra-superiore_ricerca.png?alt=media&#x26;token=5540ef6c-fb6b-4152-be96-9fd3468bc683" alt=""><figcaption><p>Casella Search (Cerca)</p></figcaption></figure>
 
 Nella barra superiore sono presenti molti strumenti, come mostrato nella figura sottostante e descritti nei paragrafi seguenti.
+
+La freccia "Back to My Projects" permette di tornare alla schermata iniziale con tutti i progetti.
 
 <figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FUbnnUJjgUcLaIMYQRMtm%2F01_barra-superiore_header-completo.png?alt=media&#x26;token=1882fee5-1d2c-408b-bd9d-97249f3492ff" alt=""><figcaption><p>Strumenti della barra superiore</p></figcaption></figure>
 
@@ -43,7 +45,7 @@ In alto a sinistra sono presenti alcuni strumenti di base che, in ordine da sini
 Gli strumenti specifici per le simulazioni di allagamento sono i seguenti:
 
 * Strumento denominato “_Rain_” (Pioggia), per disegnare e localizzare un evento pluviometrico in corrispondenza di una sotto-area all'interno del dominio [#definizione-e-caratterizzazione-dellevento-pluviale-pluvial-scenario-1-rain](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md#definizione-e-caratterizzazione-dellevento-pluviale-pluvial-scenario-1-rain "mention") ( [simulazione-allagamento-pluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md "mention"))
-* Strumento denominato “_dtm editings tools_” (Strumenti di modifica del DTM), che apre un menu con le due voci **Wall** (Muro) e **Holes** (Buche), per disegnare e localizzare barriere fisiche e buche come azioni di mitigazione [modifica-del-terreno-ground-modification.md](../simulazioni-allagamento-pericolo-e-danno/modifica-del-terreno-ground-modification.md "mention") ( [misure-di-mitigazione-del-rischio-di-alluvione.md](../misure-di-mitigazione/misure-di-mitigazione-del-rischio-di-alluvione.md "mention"))
+* Strumento denominato “_DTM editing tools_” (Strumenti di modifica del DTM), che apre un menu con le due voci **Wall** (Muro) e **Holes** (Buche), per disegnare e localizzare barriere fisiche e buche come azioni di mitigazione [modifica-del-terreno-ground-modification.md](../simulazioni-allagamento-pericolo-e-danno/modifica-del-terreno-ground-modification.md "mention") ( [misure-di-mitigazione-del-rischio-di-alluvione.md](../misure-di-mitigazione/misure-di-mitigazione-del-rischio-di-alluvione.md "mention"))
 
 <figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FtVzlrwoXz0FckJy41dqH%2F05_barra-superiore_menu-dtm-editings-tools.png?alt=media&#x26;token=a8b77c83-9615-4a53-b156-17f61fe19566" alt=""><figcaption></figcaption></figure>
 

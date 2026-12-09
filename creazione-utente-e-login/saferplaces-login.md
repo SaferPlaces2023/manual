@@ -29,11 +29,11 @@ layout:
 
 # 💡 SaferPlaces Login
 
-> Una volta [ricevute le credenziali di accesso alla piattaforma](registrazione-e-attivazione-utente.md), per accedere al servizio, inserisci il tuo username e password nella finestra di login. Se hai dimenticato le [credenziali](saferplaces-login.md#recupero-credenziali), puoi recuperarle seguendo la procedura di recupero.
+> Una volta [ricevute le credenziali di accesso alla piattaforma](registrazione-e-attivazione-utente.md), per accedere al servizio si inseriscono lo username e la password nella finestra di login. In caso di smarrimento delle [credenziali](saferplaces-login.md#recupero-credenziali), è possibile recuperarle seguendo la procedura di recupero.
 
+La finestra di login riporta due modalità di accesso: **ENTRA ID** (accesso tramite Entra ID) e **SAFERPLACES ID** (accesso con le credenziali SaferPlaces). In fondo alla finestra è indicato il numero di versione della piattaforma.
 
-
-<figure><img src="../.gitbook/assets/LOGIN.png" alt=""><figcaption><p>Pagina di Log in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/01_Login.png" alt=""><figcaption><p>Pagina di Log in</p></figcaption></figure>
 
 {% embed url="https://drive.google.com/open?id=1DT1XKD9rWGJbwU6B444ZOHuR9P8w8qjp&usp=drive_fs" %}
 
@@ -41,11 +41,9 @@ layout:
 
 <summary>Recupero credenziali</summary>
 
-Il recupero delle credenziali e della password si attiva cliccando su FORGOT MY PASSWORD presente nella finestra di LOGIN.
+Il recupero delle credenziali e della password si attiva cliccando su FORGOT MY PASSWORD (Password dimenticata) presente nella finestra di LOGIN (Accesso).
 
 Inserendo l'indirizzo email il sistema invierà via email le credenziali smarrite.
-
-
 
 </details>
 
@@ -54,6 +52,3 @@ Inserendo l'indirizzo email il sistema invierà via email le credenziali smarrit
 >
 
 ***
-
-
-

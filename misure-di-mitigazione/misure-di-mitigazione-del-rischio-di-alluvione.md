@@ -57,7 +57,7 @@ Quando una simulazione viene eseguita considerando muri e/o buche, all'interno d
 
 Barriere fisiche come dune, argini o muri che possono contenere e limitare l'estensione spaziale e ridurre i battenti acqua associate agli scenari di allagamento.
 
-Le barriere fisiche possono essere aggiunte al dominio di calcolo con la voce **Wall** (**Muro**) del menu **"**_**dtm editings tools**_**"** (strumenti di modifica del DTM) della [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention"), che permette di disegnare elementi lineari (polilinea) e di definire un'altezza in m. L'altezza assegnata è riportata nell'etichetta dell'elemento (ad esempio "wall-1 7.5m").
+Le barriere fisiche possono essere aggiunte al dominio di calcolo con la voce **Wall** (**Muro**) del menu **"**_**DTM editing tools**_**"** (strumenti di modifica del DTM) della [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention"), che permette di disegnare elementi lineari (polilinea) e di definire un'altezza in m. L'altezza assegnata è riportata nell'etichetta dell'elemento (ad esempio "wall-1 7.5m").
 
 Le barriere fisiche editate sono simulate modificando la quota del DTM e quindi determinano un effetto di contenimento dei fenomeni di allagamento.
 
@@ -73,7 +73,7 @@ L'effetto è particolarmente evidente nella simulazione delle inondazioni costie
 
 Le buche sono depressioni del terreno in cui l'acqua può accumularsi, sottraendo volume al deflusso superficiale e riducendo l'estensione delle aree allagate a valle.
 
-Le buche possono essere aggiunte al dominio di calcolo con la voce **Holes** (**Buche**) del menu **"**_**dtm editings tools**_**"** (strumenti di modifica del DTM) della [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention"), che permette di disegnare elementi poligonali nell'area di interesse.
+Le buche possono essere aggiunte al dominio di calcolo con la voce **Holes** (**Buche**) del menu **"**_**DTM editing tools**_**"** (strumenti di modifica del DTM) della [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention"), che permette di disegnare elementi poligonali nell'area di interesse.
 
 Analogamente ai muri, anche le buche sono simulate modificando la quota del DTM. Gli elementi disegnati sono salvati nel layer hole del gruppo ground-modifications (modifiche del terreno).
 

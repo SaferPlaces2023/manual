@@ -31,7 +31,7 @@ layout:
 
 La piattaforma cloud-web SaferPlaces è accessibile al seguente link:
 
-{% embed url="https://development.saferplaces.co" %}
+{% embed url="https://test-eks.saferplaces.co" %}
 
 È possibile anche l'attivazione di una piattaforma creata specificamente per utenti con credenziali del Servizio di Protezione Civile della Regione Emilia-Romagna ( [creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-regione-er](gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-regione-er/ "mention") ) o dell'ADBPO ( [creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-adbpo](gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-adbpo/ "mention"))
 

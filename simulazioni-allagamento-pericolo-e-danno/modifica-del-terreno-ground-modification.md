@@ -5,7 +5,7 @@ Gli strumenti di **Ground Modification** (Modifica del terreno) consentono di mo
 * **Wall** (Muro): elemento lineare con altezza assegnata, che simula barriere fisiche come muri, argini e dune;
 * **Holes** (Buche): elemento poligonale con profondità assegnata, che simula depressioni e scavi in cui l'acqua può accumularsi.
 
-Entrambi gli strumenti si trovano nel menu **dtm editings tools** (strumenti di modifica del DTM) della [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention"). Gli elementi disegnati vengono salvati nel gruppo **ground-modifications** (modifiche del terreno), contenuto nel gruppo **Mitigations** (Misure di mitigazione) del pannello dei layer (Livelli), rispettivamente nei layer **wall** e **hole**.
+Entrambi gli strumenti si trovano nel menu **DTM editing tools** (strumenti di modifica del DTM) della [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention"). Gli elementi disegnati vengono salvati nel gruppo **ground-modifications** (modifiche del terreno), contenuto nel gruppo **Mitigations** (Misure di mitigazione) del pannello dei layer (Livelli), rispettivamente nei layer **wall** e **hole**.
 
 {% hint style="info" %}
 Gli elementi vengono salvati automaticamente nel progetto al termine del disegno e a ogni modifica dei parametri: la piattaforma conferma l'operazione con il messaggio "Features saved successfully" (Elementi salvati con successo). Non è quindi necessario un salvataggio manuale.
@@ -23,9 +23,9 @@ Per una descrizione generale delle misure di mitigazione e dei loro effetti si r
 
 ## Disegnare un muro (Wall)
 
-**Passo 1 - Selezionare lo strumento.** Aprire il progetto, cliccare sul pulsante **dtm editings tools** (strumenti di modifica del DTM) della Barra superiore e scegliere la voce **Wall** (Muro) dal menu che si apre.
+**Passo 1 - Selezionare lo strumento.** Aprire il progetto, cliccare sul pulsante **DTM editing tools** (strumenti di modifica del DTM) della Barra superiore e scegliere la voce **Wall** (Muro) dal menu che si apre.
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FrAGu5HnsWSIqyF8GwOUa%2F01_menu_dtm_editings_tools.png?alt=media&#x26;token=1373e4ef-4e48-4de7-8dde-26f6f2ac60b3" alt=""><figcaption><p><em>Menu dtm editings tools con le voci Wall (Muro) e Holes (Buche).</em></p></figcaption></figure>
+<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FrAGu5HnsWSIqyF8GwOUa%2F01_menu_dtm_editings_tools.png?alt=media&#x26;token=1373e4ef-4e48-4de7-8dde-26f6f2ac60b3" alt=""><figcaption><p><em>Menu DTM editing tools con le voci Wall (Muro) e Holes (Buche).</em></p></figcaption></figure>
 
 **Passo 2 - Leggere il suggerimento.** Dopo la selezione dello strumento, spostando il puntatore sulla mappa compare il suggerimento "Right-click → New to draw a feature" (Clic destro → Nuovo per disegnare un elemento), che indica come iniziare il disegno.
 
@@ -72,9 +72,9 @@ Per modificare o eliminare un muro già disegnato si seleziona l'elemento e si u
 
 ## Disegnare una buca (Holes)
 
-**Passo 1 - Selezionare lo strumento.** Dal menu **dtm editings tools** (strumenti di modifica del DTM) della Barra superiore si sceglie la voce **Holes** (Buche), come mostrato nella Figura seguente.
+**Passo 1 - Selezionare lo strumento.** Dal menu **DTM editing tools** (strumenti di modifica del DTM) della Barra superiore si sceglie la voce **Holes** (Buche), come mostrato nella Figura seguente.
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2F6bF3Us48AcE3JzSSVdXX%2F01_menu_dtm_editings_tools.png?alt=media&#x26;token=a10f4bca-81d9-4b7c-9907-193a41a589c0" alt=""><figcaption><p><em>Menu dtm editings tools con le voci Wall (Muro) e Holes (Buche).</em></p></figcaption></figure>
+<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2F6bF3Us48AcE3JzSSVdXX%2F01_menu_dtm_editings_tools.png?alt=media&#x26;token=a10f4bca-81d9-4b7c-9907-193a41a589c0" alt=""><figcaption><p><em>Menu DTM editing tools con le voci Wall (Muro) e Holes (Buche).</em></p></figcaption></figure>
 
 **Passo 2 - Avviare un nuovo elemento.** Cliccare con il tasto destro sulla mappa, nel punto in cui si vuole iniziare la buca. Il menu contestuale contiene le voci **New** (Nuovo), **Edit** (Modifica), **Delete** (Elimina) e **Clear** (Pulisci), seguite dal parametro **Depth \[m]** (Profondità). Si sceglie **New** (Nuovo). Il suggerimento "Right-click → New to draw a feature" (Clic destro → Nuovo per disegnare un elemento) resta visibile sulla mappa.
 

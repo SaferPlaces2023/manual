@@ -1,5 +1,5 @@
 ---
-description: Versione  v0.2.371 del 01/12/2026
+description: Versione v0.2.372
 cover: .gitbook/assets/Asset 10.jpg
 coverY: 0
 layout:
