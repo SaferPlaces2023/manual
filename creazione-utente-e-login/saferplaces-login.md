@@ -33,7 +33,7 @@ layout:
 
 
 
-<figure><img src="../.gitbook/assets/image (42).png" alt=""><figcaption><p>Pagina di Log in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/LOGIN.png" alt=""><figcaption><p>Pagina di Log in</p></figcaption></figure>
 
 {% embed url="https://drive.google.com/open?id=1DT1XKD9rWGJbwU6B444ZOHuR9P8w8qjp&usp=drive_fs" %}
 

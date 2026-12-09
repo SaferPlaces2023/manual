@@ -48,7 +48,7 @@ Gli elementi disegnati vengono raccolti nel gruppo Mitigations (Misure di mitiga
 {% endhint %}
 
 {% hint style="warning" %}
-Quando una simulazione viene eseguita considerando muri e/o buche, all'interno della cartella con il nome della simulazione, insieme ai risultati, viene posizionato anche il nuovo DTM modificato con le modifiche indicate (layer LIDAR\_RER\_ seguito dal nome della simulazione).
+Quando una simulazione viene eseguita considerando muri e/o buche, all'interno della cartella con il nome della simulazione, insieme ai risultati, viene posizionato anche il nuovo DTM modificato con le modifiche indicate (layer LIDAR\_RER\_ seguito dal nome della simulazione e dal suffisso .edited).
 {% endhint %}
 
 <details>
@@ -77,7 +77,7 @@ Le buche possono essere aggiunte al dominio di calcolo con la voce **Holes** (**
 
 Analogamente ai muri, anche le buche sono simulate modificando la quota del DTM. Gli elementi disegnati sono salvati nel layer hole del gruppo ground-modifications (modifiche del terreno).
 
-Il DTM modificato con muri e buche viene salvato, per ciascuna simulazione che li considera, nella cartella della simulazione come layer LIDAR\_RER\_ seguito dal nome della simulazione.
+Il DTM modificato con muri e buche viene salvato, per ciascuna simulazione che li considera, nella cartella della simulazione come layer LIDAR\_RER\_ seguito dal nome della simulazione e dal suffisso .edited.
 
 </details>
 

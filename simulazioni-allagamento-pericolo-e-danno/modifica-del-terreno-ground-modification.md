@@ -16,7 +16,7 @@ Gli elementi vengono salvati automaticamente nel progetto al termine del disegno
 {% endhint %}
 
 {% hint style="warning" %}
-**DTM modificato.** Quando si esegue una simulazione selezionando muri e/o buche nel passo delle modifiche del terreno del Wizard, nella cartella della simulazione, insieme ai risultati, viene inserito anche il nuovo DTM modificato (layer LIDAR\_RER\_ seguito dal nome della simulazione, ad esempio LIDAR\_RER\_RAIN161147), che include le modifiche indicate. Se nella simulazione non si considerano modifiche del terreno, il DTM modificato non viene creato.
+**DTM modificato.** Quando si esegue una simulazione selezionando muri e/o buche nel passo delle modifiche del terreno del Wizard, nella cartella della simulazione, insieme ai risultati, viene inserito anche il nuovo DTM modificato (layer LIDAR\_RER\_ seguito dal nome della simulazione e dal suffisso .edited, ad esempio LIDAR\_RER\_RAIN161147.edited), che include le modifiche indicate. Insieme al DTM modificato vengono creati, nello stesso gruppo, anche i layer streams, watersheds.labels e bluespots.labels, calcolati sul nuovo DTM. Se nella simulazione non si considerano modifiche del terreno, il DTM modificato e questi layer non vengono creati.
 {% endhint %}
 
 Per una descrizione generale delle misure di mitigazione e dei loro effetti si rimanda alla pagina [misure-di-mitigazione-del-rischio-di-alluvione.md](../misure-di-mitigazione/misure-di-mitigazione-del-rischio-di-alluvione.md "mention").
@@ -78,7 +78,7 @@ Per modificare o eliminare un muro già disegnato si seleziona l'elemento e si u
 
 **Passo 2 - Avviare un nuovo elemento.** Cliccare con il tasto destro sulla mappa, nel punto in cui si vuole iniziare la buca. Il menu contestuale contiene le voci **New** (Nuovo), **Edit** (Modifica), **Delete** (Elimina) e **Clear** (Pulisci), seguite dal parametro **Depth \[m]** (Profondità). Si sceglie **New** (Nuovo). Il suggerimento "Right-click → New to draw a feature" (Clic destro → Nuovo per disegnare un elemento) resta visibile sulla mappa.
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FVOlHWUGTvzvYJOpmxq77%2F10_menu_contestuale_holes_new.jpg?alt=media&#x26;token=f73637d3-1192-4d35-a13e-22e3fc8c128d" alt=""><figcaption><p><em>Figura 10 - Menu contestuale dello strumento Holes (Buche) con la voce New (Nuovo) e il parametro Depth (Profondità).</em></p></figcaption></figure>
+<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FVOlHWUGTvzvYJOpmxq77%2F10_menu_contestuale_holes_new.jpg?alt=media&#x26;token=f73637d3-1192-4d35-a13e-22e3fc8c128d" alt=""><figcaption><p><em>Menu contestuale dello strumento Holes (Buche) con la voce New (Nuovo) e il parametro Depth (Profondità).</em></p></figcaption></figure>
 
 **Passo 3 - Disegnare il poligono.** Come per il muro, la piattaforma mostra le istruzioni "Click to add vertices | Double-click to finish | Esc to cancel" (Clic per aggiungere vertici | Doppio clic per terminare | Esc per annullare). Per una buca di forma quadrangolare bastano quattro vertici: si cliccano sulla mappa i primi tre punti del contorno. Durante il disegno l'area prende forma e l'etichetta mostra "???" e un volume di circa 0 m³, perché la profondità non è ancora stata assegnata. Con CTRL+Z è possibile rimuovere l'ultimo vertice inserito.
 

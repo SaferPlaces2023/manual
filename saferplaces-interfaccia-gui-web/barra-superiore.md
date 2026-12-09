@@ -43,7 +43,7 @@ In alto a sinistra sono presenti alcuni strumenti di base che, in ordine da sini
 Gli strumenti specifici per le simulazioni di allagamento sono i seguenti:
 
 * Strumento denominato “_Rain_” (Pioggia), per disegnare e localizzare un evento pluviometrico in corrispondenza di una sotto-area all'interno del dominio [#definizione-e-caratterizzazione-dellevento-pluviale-pluvial-scenario-1-rain](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md#definizione-e-caratterizzazione-dellevento-pluviale-pluvial-scenario-1-rain "mention") ( [simulazione-allagamento-pluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md "mention"))
-* Strumento denominato “_dtm editings tools_” (Strumenti di modifica del DTM), che apre un menu con le due voci **Wall** (Muro) e **Holes** (Buche), per disegnare e localizzare barriere fisiche e buche come azioni di mitigazione [#barriere-fisiche-3-barriers](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-costiero.md#barriere-fisiche-3-barriers "mention") ( [misure-di-mitigazione-del-rischio-di-alluvione.md](../misure-di-mitigazione/misure-di-mitigazione-del-rischio-di-alluvione.md "mention"))
+* Strumento denominato “_dtm editings tools_” (Strumenti di modifica del DTM), che apre un menu con le due voci **Wall** (Muro) e **Holes** (Buche), per disegnare e localizzare barriere fisiche e buche come azioni di mitigazione [modifica-del-terreno-ground-modification.md](../simulazioni-allagamento-pericolo-e-danno/modifica-del-terreno-ground-modification.md "mention") ( [misure-di-mitigazione-del-rischio-di-alluvione.md](../misure-di-mitigazione/misure-di-mitigazione-del-rischio-di-alluvione.md "mention"))
 
 <figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FtVzlrwoXz0FckJy41dqH%2F05_barra-superiore_menu-dtm-editings-tools.png?alt=media&#x26;token=a8b77c83-9615-4a53-b156-17f61fe19566" alt=""><figcaption></figcaption></figure>
 
@@ -71,8 +71,8 @@ Una descrizione dettagliata è presente in [visualizzazione-dei-risultati.md](..
 
 * Volume/Damage tools (Strumenti Volume/Danno) [#volume-chart-e-damage-chart](../risultati/visualizzazione-dei-risultati.md#volume-chart-e-damage-chart "mention")
 * Section (Sezione) [#section-sezione-trasversale](../risultati/visualizzazione-dei-risultati.md#section-sezione-trasversale "mention")
-* Identify (Identificazione) [#identify](../risultati/visualizzazione-dei-risultati.md#identify "mention")
-* Bluespots: analisi e bilancio idrico dei [#bluespots](../risultati/visualizzazione-dei-risultati.md#bluespots "mention")
+* Identify (Identificazione) [#identify-identifica](../risultati/visualizzazione-dei-risultati.md#identify-identifica "mention")
+* Bluespots: analisi e bilancio idrico dei bluespot (depressioni del terreno in cui si accumula l'acqua) per le simulazioni pluviali e fluviali, con qualsiasi modello. I risultati compaiono nel pannello "Bluespot Identify" della barra laterale sinistra [#bluespot-identify](../risultati/visualizzazione-dei-risultati.md#bluespot-identify "mention")
 
 Si veda il capitolo sui risultati ( [RISULTATI](https://app.gitbook.com/s/6c2VPF8JkgWbiOXryLoV/risultati "mention")) per maggiori approfondimenti sulla funzione dei singoli strumenti.
 
@@ -108,12 +108,12 @@ Lo strumento “_SaferSat_” consente all'utente di generare automaticamente la
 
 Cliccando sul pulsante si apre la finestra "SaferSat", che richiede due parametri di input:
 
-* **Event date** (Data dell'evento): data dell'evento di alluvione, campo obbligatorio selezionabile dal calendario;
+* **Event date** (Data dell'evento): data dell'evento di alluvione, campo obbligatorio selezionabile dal calendario. Nel calendario sono cerchiati i giorni per i quali è disponibile un'immagine Sentinel-1 dell'area;
 * **Time window** (Finestra temporale): numero di giorni, a partire dalla data dell'evento, in cui il sistema verifica la disponibilità delle immagini satellitari, impostabile con un cursore da 1 a 14 giorni (valore iniziale 7 giorni). Il satellite non acquisisce immagini dell'area tutti i giorni e potrebbe quindi non avere ripreso la data dell'evento: una finestra più ampia aumenta la probabilità di trovare un'acquisizione.
 
-L'area di interesse è il dominio di calcolo attivato, mentre non sono più richiesti i parametri bbox e DEM previsti dal precedente strumento Safer 001. L'elaborazione si avvia con il pulsante **CONFIRM** (Conferma); con **CANCEL** (Annulla) la finestra si chiude senza avviare l'elaborazione.
+L'area di interesse è il dominio di calcolo attivato, quindi non è necessario definire un'area (bbox) né un DEM. L'elaborazione si avvia con il pulsante **CONFIRM** (Conferma); con **CANCEL** (Annulla) la finestra si chiude senza avviare l'elaborazione.
 
-Al termine dell'elaborazione viene creata nel progetto una cartella denominata Safer, che contiene le maschere delle aree allagate e le relative altezze d'onda.
+Al termine dell'elaborazione viene creato, nel pannello Layers (Layer), il gruppo Satellite (Satellite), che contiene un sottogruppo con il nome del lavoro, formato dalla sigla SAT seguita da un numero (ad esempio SAT101340). Il sottogruppo contiene i layer SaferSat\_Observed\_Flood\_Extent (Estensione osservata dell'allagamento), SaferSat\_Max\_Flood\_Extent (Estensione massima dell'allagamento) e SaferSat\_Estimated\_Flood\_Depth (Profondità stimata dell'allagamento).
 
 Si rimanda al capitolo con la descrizione degli strumenti satellitari per maggiori approfondimenti ( [Analisi satellitari](https://app.gitbook.com/s/6c2VPF8JkgWbiOXryLoV/analisi-satellitari "mention"))
 

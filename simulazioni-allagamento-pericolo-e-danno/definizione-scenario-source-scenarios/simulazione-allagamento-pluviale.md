@@ -85,7 +85,7 @@ Sotto l'elenco sono disponibili tre pulsanti:
 Le modalità di disegno e i parametri di muri e buche sono descritti nella pagina [modifica-del-terreno-ground-modification.md](../modifica-del-terreno-ground-modification.md "mention").
 
 {% hint style="warning" %}
-Se la simulazione viene eseguita con muri e/o buche selezionati, nella cartella con il nome della simulazione, insieme ai risultati, viene posizionato anche il nuovo DTM modificato con le modifiche indicate (layer LIDAR\_RER\_ seguito dal nome della simulazione). Senza modifiche selezionate il DTM modificato non viene creato.
+Se la simulazione viene eseguita con muri e/o buche selezionati, nella cartella con il nome della simulazione, insieme ai risultati, viene posizionato anche il nuovo DTM modificato con le modifiche indicate (layer LIDAR\_RER\_ seguito dal nome della simulazione e dal suffisso .edited). Insieme al DTM modificato vengono creati anche i layer streams, watersheds.labels e bluespots.labels, calcolati sul nuovo DTM. Senza modifiche selezionate questi layer non vengono creati.
 {% endhint %}
 
 <figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FGwwP5403uWua20ryqeA9%2F07_modifications_ground_modifications.jpg?alt=media&#x26;token=9de0318f-d5fb-46c5-b333-b909fb282597" alt=""><figcaption><p><em>3-MODIFICATIONS: selezione dei muri e delle buche da simulare.</em></p></figcaption></figure>

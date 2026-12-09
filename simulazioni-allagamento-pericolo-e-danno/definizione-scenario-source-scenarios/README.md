@@ -6,9 +6,7 @@ Inoltre, vengono fornite informazioni essenziali sul livello di profondità dell
 
 Grazie a queste funzionalità, SaferPlaces si pone come una risorsa indispensabile per enti pubblici e privati interessati a ridurre al minimo le perdite economiche e aumentare la resilienza dei territori nei confronti di eventi calamitosi. La capacità di effettuare analisi dettagliate e mirate consente di prendere decisioni informate, pianificare efficacemente strategie di risposta e proporre interventi di lungo termine per la protezione dell'ambiente e delle infrastrutture urbane.
 
-
-
-Per procedere con le simulazioni, accedi alla scheda "Source Scenario" situata in alto nella barra laterale sinistra dell'interfaccia.
+Per procedere con le simulazioni, si accede alla scheda "Source Scenarios" (Scenari sorgente) situata in alto nella barra laterale sinistra dell'interfaccia.
 
 {% hint style="danger" %}
 Il primo elemento delle attività nel pannello a sinistra è denominato _Source Scenarios_ (scenari sorgente) ed è utilizzato per eseguire simulazioni di alluvione.
@@ -20,7 +18,7 @@ Sono stati sviluppati modelli innovativi ed efficienti per tutte e tre le fonti 
 
 * [Pluviale](simulazione-allagamento-pluviale.md) - RAINFALL Determinato da pioggie intense per assegnata durata :cloud\_rain:
 * [Fluviale](simulazione-allagamento-fluviale/) - RIVER Determinato da rilasci volumetrici per Breccia/Rottura Arginale o Sormonto :wavy\_dash:
-* [Costiero](simulazione-allagamento-costiero.md) -COASTAL  Determinato dal livello del mare come combinazione di Storm Surge, Marea e Onda. :ocean:
+* [Costiero](simulazione-allagamento-costiero.md) -COASTAL Determinato dal livello del mare come combinazione di Storm Surge, Marea e Onda. :ocean:
 
 {% hint style="info" %}
 Una guida passo-passo aiuterà l'utente a inserire tutte le informazioni necessarie per calcolare il rischio di alluvione e i relativi danni. L'utente potrà creare uno scenario climatico che rifletta le condizioni storiche, attuali o future.

@@ -29,137 +29,150 @@ layout:
 
 # 🛠️ Visualizzazione dei risultati
 
-Pochi minuti dopo l'esecuzione della simulazione, l'utente può visualizzare i risultati, che si dividono in due tipi di layer spaziali:
+Pochi minuti dopo l'esecuzione della simulazione è possibile visualizzare i risultati, che si dividono in due tipi di layer spaziali:
 
-* Un layer Raster GeoTiff che rappresenta sia l'estensione che la profondità dell'acqua delle aree allagate (in blu)
-* Un layer vettoriale ShapeFile per il calcolo del danno economico per ciascun edificio allagato. Questo layer appare solo se si è attivato il calcolo del danno nel Wizard di simulazione.
+* un layer raster GeoTiff che rappresenta sia l'estensione che la profondità dell'acqua delle aree allagate (in blu), contraddistinto dal prefisso **WD\_** (Water Depth, Profondità dell'acqua);
+* un layer vettoriale ShapeFile per il calcolo del danno economico per ciascun edificio allagato, contraddistinto dal prefisso **DMG\_** (Damage, Danno). Questo layer appare solo se si è attivato il calcolo del danno nel Wizard (procedura guidata) di simulazione.
 
-I due layer geospaziali vengono caricati automaticamente nelle categorie specifiche che corrispondono alla loro fonte di pericolo: “_RAINFALL, RIVER, COASTAL_ o _DAMAGE_”.&#x20;
+I layer geospaziali vengono caricati automaticamente nel gruppo corrispondente alla fonte di pericolo (**Rainfall** - Pioggia, **River** - Fiume o **Coastal** - Costa) del pannello Layers (Layer), all'interno di un sottogruppo con il nome della simulazione, come descritto nella [barra-laterale-destra.md](../saferplaces-interfaccia-gui-web/barra-laterale-destra.md "mention").
 
-Il nome del Layer generato contiene il nome della simulaizone definito in fase di generazione dello scenario con davanti i suffissi:
+Il nome del layer generato contiene il nome della simulazione definito in fase di generazione dello scenario, preceduto dai prefissi:
 
-* WD\_ Nel caso dei layer di allagamento
-* DMG\_ Nel caso dei layer di Danno Economico
+* WD\_ nel caso dei layer di allagamento;
+* DMG\_ nel caso dei layer di danno economico.
 
 #### Generazione di Output dai Modelli di Simulazione
 
-I modelli di simulazione producono una serie di layer raster di output a intervalli definiti dai parametri di simulazione. Questi output sono organizzati in sottogruppi con il nome della simulazione (es. WD\_RIVER164153). I raster corrispondono a punti temporali specifici in secondi (es. @600 sec equivale a 10 minuti).
+Gli output sono organizzati in sottogruppi con il nome della simulazione.
 
-Nello stesso gruppo sono inclusi anche un raster dei valori massimi di profondità dell'acqua (.max) e un file vettoriale che rappresenta l'estensione massima dell'allagamento (.mask).
+I modelli SaferRain e SaferCoast producono un solo raster finale di output.&#x20;
 
+I modelli idrodinamici di simulazione producono una serie di raster di output a intervalli definiti dai parametri di simulazione. Gli output sono organizzati in sottogruppi con il nome della simulazione (ad esempio WD\_RIVER164153).
 
+Nei gruppi dei risultati delle simulazioni eseguite con il modello [untrim.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/untrim.md "mention") o con il modello [swclone.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/swclone.md "mention") compare, accanto al layer WD\_, l'icona play (Riproduci): cliccandovi si genera una visualizzazione dinamica dell'evoluzione temporale dell'allagamento simulato. In basso sulla mappa compare una barra di riproduzione, con i seguenti comandi, riconoscibili dal nome che compare posizionando il cursore del mouse sul pulsante:
 
-<figure><img src="../.gitbook/assets/Screenshot 2025-01-03 at 11.25.35.png" alt=""><figcaption></figcaption></figure>
+* **Play/Pause** (Riproduci/Pausa);
+* cursore del tempo, che riporta l'istante visualizzato (ad esempio 1h);
+* **timeline speed** (velocità della timeline): a ogni clic la velocità di riproduzione cambia, passando ciclicamente tra quattro valori indicati con una, due, tre o quattro frecce (>, >>, >>>, >>>>);
+* **Loop** (Ripetizione): ripete la riproduzione in ciclo;
+* **Show/Hide max** (Mostra/Nascondi massimo): mostra o nasconde la profondità dell'acqua (WD) massima raggiunta in tutta la simulazione;
+* **Show/Hide mask** (Mostra/Nascondi maschera): se attivato, sulla mappa compare il layer dei valori massimi della simulazione (ad esempio WD\_RAIN140209.max) con la relativa legenda;
+* **Close timeline** (Chiudi timeline): chiude la barra di riproduzione.
 
-Nel gruppo dei risultati di UNTRIM è possibile cliccando sull'icona play  generare una visualizzazione dinamica dell'evoluzione temporale dell'allagamento simulato dal modello [untrim.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/untrim.md "mention").
+Nelle simulazioni eseguite con il modello [safer\_rain.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/safer_rain.md "mention") o con il modello SaferCoast l'icona play non è presente, perché questi modelli producono un solo raster finale.
 
 <figure><img src="../.gitbook/assets/Screenshot 2025-01-03 at 11.33.16.png" alt=""><figcaption></figcaption></figure>
-
-
 
 {% embed url="https://drive.google.com/file/d/177rNt7j1K2sMjnBojQ5gIxDvJ0NhT8F6/view?usp=sharing" %}
 
 {% hint style="warning" %}
-Puoi scaricare gli output generati come file raster Geotiff o shapefile vettoriali. Basta fare clic con il tasto destro sul layer desiderato e selezionare "_Export_" (Esporta).
+È possibile scaricare gli output generati come file raster GeoTiff o shapefile vettoriali, facendo clic con il tasto destro sul layer desiderato e selezionando "_Export_" (Esporta).
+
+È possibile scaricare gli output generati come file pdf facendo clic con il tasto destro sul layer desiderato e selezionando "_Export to pdf_" (Esporta come pdf).
 {% endhint %}
 
-&#x20;Inoltre i seguenti  strumenti disponibili nella [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention") aiutano a esaminare i risultati ottenuti:&#x20;
-
-
+Inoltre i seguenti strumenti, disponibili nella [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention"), aiutano a esaminare i risultati ottenuti:
 
 <details>
 
-<summary>Section  - Sezione Trasversale</summary>
+<summary>Section - Sezione Trasversale</summary>
 
 ![](<../.gitbook/assets/image (30).png>)
 
-Lo strumento "Sezione" ti consente di determinare facilmente la profondità dell'acqua per un'area specifica tracciando una linea su qualsiasi layer di profondità dell'acqua. Una nuova finestra in basso sullo schermo mostra la sezione trasversale dell'area selezionata.
+Lo strumento "Section" (Sezione) consente di determinare facilmente la profondità dell'acqua per un'area specifica, tracciando una linea sull'area di interesse.&#x20;
 
-![](<../.gitbook/assets/image (31).png>)
+**Saranno visualizzati solo i layer accesi.**
+
+La linea si traccia cliccando il punto iniziale sulla mappa e cliccando due volte sul punto finale. Una nuova finestra in basso sullo schermo mostra la sezione trasversale dell'area selezionata, con la distanza (Distance, in m) sull'asse orizzontale e l'altezza (Height, in m) su quello verticale; la finestra si chiude con il pulsante rosso in alto a sinistra.
+
+![Section](../.gitbook/assets/Selection.png)
+
+{% hint style="info" %}
+È possibile accendere o spegnere un layer visualizzato cliccando sull'icona indicata nell'immagine in basso.
+{% endhint %}
 
 </details>
 
 <details>
 
-<summary>“<em>Identify</em> " </summary>
+<summary>"<em>Identify</em>" (Identifica)</summary>
 
 ![](<../.gitbook/assets/image (34).png>)
 
-Lo Strumento _Identifica_ fornisce informazioni in un punto specifico per i layer geospaziali attivi.
+Lo strumento "_Identify_" (Identifica) fornisce informazioni in un punto specifico per i layer geospaziali attivi.
 
-&#x20;Per il layer di allagamento attivo, mostra la profondità dell'acqua; per gli edifici selezionati, visualizza i danni economici basati sui layer di danno economico attivi  sulla [barra-laterale-destra.md](../saferplaces-interfaccia-gui-web/barra-laterale-destra.md "mention")
+I risultati compaiono nel pannello Identify della [barra-laterale-sinistra.md](../saferplaces-interfaccia-gui-web/barra-laterale-sinistra.md "mention"), in una tabella con le colonne **Layer** (Layer) e **Value** (Valore): una riga per ogni layer raster attivo, con il valore nel punto selezionato ("no data", nessun dato, se nel punto il layer non ha valori).&#x20;
 
-I risultati appariranno nel pannello delle attività corrispondente sulla sinistra.
+Per il layer di allagamento attivo il valore indicato è la profondità dell'acqua, espressa in metri; il nome del layer è seguito dall'istante visualizzato, in secondi (ad esempio WD\_RAIN140209@7200), mentre per il DEEM viene visualizzata la quota.
+
+Per gli edifici selezionati vengono visualizzati i danni economici, in base ai layer di danno economico attivi nella [barra-laterale-destra.md](../saferplaces-interfaccia-gui-web/barra-laterale-destra.md "mention").
 
 <img src="../.gitbook/assets/image (33).png" alt="" data-size="original">
 
-
-
-
-
 </details>
 
 <details>
 
-<summary>"<em>Bluespots</em>" </summary>
+<summary>"<em>Bluespot Identify</em>"</summary>
 
 ![](<../.gitbook/assets/image (35).png>)
 
-Lo strumento "_Bluespots_" è un tool di analisi specifica dei risultati relativi a [simulazione-allagamento-pluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md "mention") ottenute dal modello [safer\_rain.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/safer_rain.md "mention").&#x20;
+Lo strumento "_Bluespot Identify_" è un tool di analisi specifica dei risultati relativi alle simulazioni di [simulazione-allagamento-pluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md "mention") e di [simulazione-allagamento-fluviale](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-fluviale/ "mention"), indipendentemente dal modello utilizzato (ad esempio [safer\_rain.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/safer_rain.md "mention"), [untrim.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/untrim.md "mention") o [swclone.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/swclone.md "mention")).
 
-Esso è presente  nella [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention") ed una volta attivato richiede di selezionare nel menu a tendina il  [#nome-simulazione](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-costiero.md#nome-simulazione "mention")per la [simulazione-allagamento-pluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md "mention") in cui si vuole procedere nell'analisi.
+Esso è presente nella [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention") e, una volta attivato, richiede di selezionare nel menu a tendina il nome della simulazione (si vedano il paragrafo "Nome Simulazione" della pagina [simulazione-allagamento-pluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md "mention") e quello della pagina [simulazione-allagamento-fluviale](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-fluviale/ "mention")) per cui si vuole procedere nell'analisi.
 
-Una volta attivato, si accenderanno automaticamente nella [barra-laterale-sinistra.md](../saferplaces-interfaccia-gui-web/barra-laterale-sinistra.md "mention")i layers del gruppo [#bluespots](visualizzazione-dei-risultati.md#bluespots "mention"), muovendosi con il mouse nei diversi sotto-bacini si attiveranno nella [barra-laterale-destra.md](../saferplaces-interfaccia-gui-web/barra-laterale-destra.md "mention")una specifica finestra con le singole voci del bilancio di massa del sotto-bacino in esame, mentre nella mappa verranno evidenziati i seguenti sotto-bacini:
+Una volta attivato, si accendono automaticamente nella [barra-laterale-sinistra.md](../saferplaces-interfaccia-gui-web/barra-laterale-sinistra.md "mention") i layer del gruppo Bluespots; muovendo il mouse nei diversi sotto-bacini si attiva nella [barra-laterale-destra.md](../saferplaces-interfaccia-gui-web/barra-laterale-destra.md "mention") una specifica finestra con le singole voci del bilancio di massa del sotto-bacino in esame, mentre nella mappa vengono evidenziati i seguenti sotto-bacini:
 
-* i bacini (VERDE) che afferiscono volume verso il bluespot in esame (BLUE)
-* i bacini (ROSSO) che riceveono volume dal bacino in esame (BLUE)
+* i bacini (VERDE) che riversano volume verso il bluespot in esame (BLU);
+* i bacini (ROSSO) che ricevono volume dal bacino in esame (BLU).
 
 <img src="../.gitbook/assets/image (36).png" alt="" data-size="original">
 
-Nella [barra-laterale-sinistra.md](../saferplaces-interfaccia-gui-web/barra-laterale-sinistra.md "mention")le voci del bilancio idrologico sono le seguenti:
+La finestra riporta una tabella con le colonne **Attribute** (Attributo) e **Value** (Valore). Le voci presenti dipendono dal modello con cui è stata eseguita la simulazione. I valori di volume e di area sono espressi in m³ e in m²; il prefisso "k" indica le migliaia (ad esempio 21,6 k m³ corrispondono a circa 21.600 m³).
 
-* Scenario= [#nome-simulazione](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md#nome-simulazione "mention") dello scenario di [simulazione-allagamento-pluviale.md](../simulazioni-allagamento-pericolo-e-danno/definizione-scenario-source-scenarios/simulazione-allagamento-pluviale.md "mention")
-* bluespot-d= identificativo del sotto bacino/depressione
-* Bluespot Volume = Volume in mc della depressione vuota
-* Rain Volume = Volume di acqua che riempie la depressione per la pioggia
-* Spill Volume = Volume in mc di acqua che riempie i sotto-bacino di valle (ROSSO) in caso di overspill ovvero troppo pieno
-* Water Volume = Volume di acqua in mc presente nella depressione, questo valore è sempre minore uguale di Bluespot Volume
-* Filling Percent % = percentuale di riempimento della depressione
-* UpStream IN Volume = volume di acqua in mc che arriva dalle depressioni di monte (VERDE) che per troppo pieno (overspill) scaricano sulla depressione in esame
+Con tutti i modelli ([safer\_rain.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/safer_rain.md "mention"), [untrim.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/untrim.md "mention") e [swclone.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/swclone.md "mention")) compaiono le seguenti voci:
 
-<img src="../.gitbook/assets/Bluespot_tool.png" alt="" data-size="original">
+* **scenario** (Scenario) = nome della simulazione dello scenario pluviale o fluviale (con il modello UnTrim il nome è seguito dal suffisso .max, ad esempio RIVER140255.max);
+* **bluespot-id** (Identificativo del bluespot) = identificativo del sotto-bacino o della depressione;
+* **Bluespot Area** (Area del bluespot) = area della depressione;
+* **Bluespot Volume** (Volume del bluespot) = volume della depressione vuota;
+* **Upstream In Volume** (Volume in ingresso da monte) = volume di acqua che arriva dalle depressioni di monte (VERDE) che, per troppo pieno (overspill), scaricano sulla depressione in esame.
 
-<img src="../.gitbook/assets/Bluespot_balance.png" alt="" data-size="original">
+
+
+Con il modello [safer\_rain.md](../simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/safer_rain.md "mention") sono disponibili anche le informazioni sui flussi e sul riempimento, con le seguenti voci aggiuntive:
+
+* **Storage Tank Stored** (Volume immagazzinato nelle vasche di accumulo) = volume immagazzinato nelle vasche di accumulo, riportato rispetto alla capacità complessiva (ad esempio 64,8 k m³ / 516 k m³), con l'indicazione della percentuale corrispondente (13%);
+* **Rain Volume** (Volume di pioggia) = volume di acqua che riempie la depressione per effetto della pioggia;
+* **Water Volume** (Volume d'acqua) = volume di acqua presente nella depressione, sempre minore o uguale al Bluespot Volume, con l'indicazione della percentuale di riempimento della depressione;
+* **Spill Volume** (Volume di troppo pieno) = volume di acqua che riempie i sotto-bacini di valle (ROSSO) in caso di overspill (troppo pieno).
+
+![](../.gitbook/assets/03_Bluespot_Identify_SaferRain.png)
 
 </details>
 
 <details>
 
-<summary>"<em>Volume Chart</em>” e “<em>Damage Chart</em>”</summary>
+<summary>"<em>Volume Chart</em>" e "<em>Damage Chart</em>"</summary>
 
 ![](<../.gitbook/assets/image (39).png>)
 
-Nella [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention") sono presenti due strumenti dedicati per interrogare sia i layer di allagamento che di danno economico mediante uno strumento di selezione areale (poligono).
+Nella [barra-superiore.md](../saferplaces-interfaccia-gui-web/barra-superiore.md "mention") sono presenti due strumenti dedicati, denominati "_Volume Chart_" (Grafico del volume) e "_Damage Chart_" (Grafico del danno), che permettono di interrogare sia i layer di allagamento sia quelli di danno economico mediante uno strumento di selezione areale (poligono). Dal pulsante "_Volume/Damage tools_" (Strumenti Volume/Danno) si apre un menu con le due voci "_Volume_" e "_Damage_" (Danno).
 
-Questi strumenti denominati rispettivamente  “_Volume Chart_” e “_Damage Chart_” riportano una statistica dei valori di allagamento e danno compresi nel poligono di selezione generato dall'utente.
+Gli strumenti riportano una statistica dei valori di allagamento e di danno compresi nel poligono di selezione generato dall'utente. Il grafico "Volume" calcola, all'interno del poligono, sia la profondità dell'acqua (WD) massima, riportata come altezza (Height) in m, sia il volume d'acqua (Volume), riportato in m³, mentre il grafico "Damage" riporta il danno in euro.
 
-Una volta attivato il pulsante, l'utente tendo premuto il tasto destro del mause può disegnare un poligono a mano libera.
+Una volta attivato lo strumento, il poligono di selezione si disegna sulla mappa cliccando i vertici e chiudendolo con un doppio clic sull'ultimo vertice.
 
-Nella [barra-laterale-sinistra.md](../saferplaces-interfaccia-gui-web/barra-laterale-sinistra.md "mention") si attiva un task di viuslizzazzione che riporta due o più istrogrammi relativi ai layer di allagamento o danno attivati sulla [barra-laterale-destra.md](../saferplaces-interfaccia-gui-web/barra-laterale-destra.md "mention").
+Nella [barra-laterale-sinistra.md](../saferplaces-interfaccia-gui-web/barra-laterale-sinistra.md "mention") si attiva un task di visualizzazione che riporta due o più istogrammi relativi ai layer di allagamento o di danno attivati nella [barra-laterale-destra.md](../saferplaces-interfaccia-gui-web/barra-laterale-destra.md "mention").
 
-ATTENZIONE - Attivare sempre un layer oggetto dell'analisi altrimenti non si visualizzano istrogrammi.
-
-
+ATTENZIONE - È necessario attivare sempre un layer oggetto dell'analisi, altrimenti non si visualizzano istogrammi.
 
 ![](<../.gitbook/assets/image (40).png>)
 
 ![](<../.gitbook/assets/image (41).png>)
-
-
 
 </details>
 
 ## Esempio di visualizzazione dei risultati di una simulazione
 
 {% embed url="https://drive.google.com/open?id=1uXj654z2RTubF5aFxsaXy-TMecSlrv2r&usp=drive_fs" %}
-

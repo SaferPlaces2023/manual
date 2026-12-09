@@ -32,7 +32,7 @@ layout:
 
 ## Introduzione
 
-[SaferPlaces](https://saferplaces.co) è una piattaforma cloud di nuova generazione che si distingue nel panorama delle soluzioni tecnologiche per la gestione del rischio alluvionale.
+[SaferPlaces](https://test-eks.saferplaces.co/) è una piattaforma cloud di nuova generazione che si distingue nel panorama delle soluzioni tecnologiche per la gestione del rischio alluvionale.
 
 Combinando avanzate tecnologie digitali con approfondite analisi idrologiche, SaferPlaces mira a fornire una "Flood Risk Intelligence" altamente accurata e personalizzabile, indispensabile per la prevenzione e la gestione dei disastri naturali legati all'acqua.
 

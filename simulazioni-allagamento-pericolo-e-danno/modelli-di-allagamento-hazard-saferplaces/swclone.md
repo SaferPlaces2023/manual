@@ -10,13 +10,13 @@ description: >-
 **Il modello SWClone è un modello più veloce e performante, che permette di eseguire simulazioni di allagamento ad alta risoluzione.**
 {% endhint %}
 
-Il modello SWClone è un modello più veloce e performante, che permette di eseguire simulazioni ad alta risoluzione. Si tratta di un modello idrodinamico alle acque basse (_shallow-water_) a elevate prestazioni di calcolo (_hpc_, High Performance Computing), che lavora su una griglia a maglia fine. Come il modello [untrim.md](untrim.md "mention"), considera la dinamica di propagazione dell'allagamento nel tempo.
+Si tratta di un modello idrodinamico alle acque basse (_shallow-water_) a elevate prestazioni di calcolo (_hpc_, High Performance Computing), che lavora su una griglia a maglia fine. Come il modello [untrim.md](untrim.md "mention"), considera la dinamica di propagazione dell'allagamento nel tempo.
 
 Il modello è indicato nella piattaforma con il badge **NEW** (Nuovo) ed è descritto come modello sperimentale (_Experimental_).
 
 SWClone è disponibile nel passo **MODEL** (Modello) del Wizard delle simulazioni pluviale, fluviale e costiera, alla voce "Select the hydraulic model" (Selezionare il modello idraulico), insieme agli altri modelli di allagamento (Hazard).
 
-<figure><img src="../../.gitbook/assets/07_Pluviale_5-MODEL_SWClone_selezione (1).png" alt=""><figcaption><p> <em>selezione del modello SWClone nel passo MODEL (Modello) del Wizard.</em></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/07_Pluviale_5-MODEL_SWClone_selezione (1).png" alt=""><figcaption><p><em>selezione del modello SWClone nel passo MODEL (Modello) del Wizard.</em></p></figcaption></figure>
 
 ## Impostazioni del modello
 
@@ -32,8 +32,6 @@ Selezionando SWClone compare il riquadro **Settings** (Impostazioni), con i pres
 Nella simulazione costiera, con il preset MEDIUM, Tmax è pari a 10 h e Ti a 1500 s (24 salvataggi nelle 10 ore); gli altri parametri hanno gli stessi valori.
 
 <figure><img src="../../.gitbook/assets/08_Pluviale_5-MODEL_SWClone_impostazioni (1).png" alt=""><figcaption><p><em>impostazioni del modello SWClone (preset MEDIUM) e riepilogo dei parametri.</em></p></figcaption></figure>
-
-
 
 <details>
 

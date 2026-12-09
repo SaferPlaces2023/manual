@@ -9,14 +9,14 @@ Durante la localizzazione delle sorgenti di rilascio volumetrico, **è fondament
 
 Così facendo, il rilascio volumetrico influenzerà solo il corso del fiume, senza provocare allagamenti a valle.
 
-Per individuare con precisione il punto di rilascio, è possibile attivare il layer watershed.labels nel gruppo "Bluespots" presente nella [barra-laterale-destra.md](../../../saferplaces-interfaccia-gui-web/barra-laterale-destra.md "mention").
+Per individuare con precisione il punto di rilascio, è possibile attivare il layer watersheds.labels, contenuto nel sottogruppo "Preprocessing" (Pre-elaborazione) del gruppo "Digital Twin" presente nella [barra-laterale-destra.md](../../../saferplaces-interfaccia-gui-web/barra-laterale-destra.md "mention").
 
 Questo layer suddivide il dominio di calcolo in sotto-bacini idrologici e aiuta a determinare in quale bacino il rilascio volumetrico causerà inondazioni.
 
 Per facilitare la localizzazione del punto di rilascio è possibile attivare il layer degli argini ( [step-3-argini-embankments\_rer.md](../../../gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-regione-er/step-3-argini-embankments_rer.md "mention"))
 {% endhint %}
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2F08s3G5rq1L8C1rAmwlEQ%2Fwatershed.png?alt=media&#x26;token=fbcae475-e448-4b93-96cd-364394f22315" alt=""><figcaption><p>Visualizzazione del layer watershed.labels</p></figcaption></figure>
+<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2F08s3G5rq1L8C1rAmwlEQ%2Fwatershed.png?alt=media&#x26;token=fbcae475-e448-4b93-96cd-364394f22315" alt=""><figcaption><p>Visualizzazione del layer watersheds.labels</p></figcaption></figure>
 
 ## RIVER: - SIMULAZIONE ALLAGAMENTO FLUVIALE
 
@@ -71,7 +71,7 @@ I pulsanti disponibili sono:
 * **DESELECT ALL** (Deseleziona tutto): deseleziona tutte le modifiche del terreno.
 
 {% hint style="warning" %}
-Se la simulazione viene eseguita con muri e/o buche selezionati, nella cartella con il nome della simulazione, insieme ai risultati, viene posizionato anche il nuovo DTM modificato con le modifiche indicate (layer LIDAR\_RER\_ seguito dal nome della simulazione). Senza modifiche selezionate il DTM modificato non viene creato.
+Se la simulazione viene eseguita con muri e/o buche selezionati, nella cartella con il nome della simulazione, insieme ai risultati, viene posizionato anche il nuovo DTM modificato con le modifiche indicate (layer LIDAR\_RER\_ seguito dal nome della simulazione e dal suffisso .edited). Insieme al DTM modificato vengono creati anche i layer streams, watersheds.labels e bluespots.labels, calcolati sul nuovo DTM. Senza modifiche selezionate questi layer non vengono creati.
 {% endhint %}
 
 <figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FfV0kWgXgFF0w7JDzXGiO%2F02_Wizard_step2_Ground_modifications.jpg?alt=media&#x26;token=bf7fee11-cc67-4993-a820-a0fda5931153" alt=""><figcaption><p>Step 2 - "GROUND MODIFICATIONS" (Modifiche del terreno)</p></figcaption></figure>
@@ -95,7 +95,7 @@ Per generare una Storage Tank, cliccare su "NEW" (Nuovo). Questo permette di pos
 Nel riquadro "Select Storage Tanks to simulate with" (Seleziona le vasche di accumulo da utilizzare nella simulazione), le Vasche di Accumulo presenti sono rappresentate da schede che riportano il nome (ad esempio storagetank-1) e la capacità in m³, e possono essere selezionate o deselezionate. Con "DESELECT ALL" (Deseleziona tutto) si deselezionano tutte le vasche selezionate.
 
 {% hint style="info" %}
-Con la combinazione di tasti **CTRL+Z** si annulla l'ultima modifica effettuata sulle vasche (Undo, Annulla), mentre con **CTRL+Y** si ripristina ciò che era stato annullato (Redo, Ripristina).&#x20;
+Con la combinazione di tasti **CTRL+Z** si annulla l'ultima modifica effettuata sulle vasche (Undo, Annulla), mentre con **CTRL+Y** si ripristina ciò che era stato annullato (Redo, Ripristina).
 
 Selezionando una vasca compare un cursore con cui si modifica la capacità volumetrica; la vasca si sposta trascinandola e si elimina dal menu del tasto destro.
 {% endhint %}
