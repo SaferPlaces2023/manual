@@ -34,7 +34,7 @@
   * [STEP 2 Edifici ADBPO - Vettoriale ShapeFile](gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-adbpo/step-2-edifici-adbpo-vettoriale-shapefile.md)
   * [STEP 3 Tasso di infiltrazione ADBPO - Raster GeoTiff](gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-adbpo/step-3-tasso-di-infiltrazione-adbpo-raster-geotiff.md)
   * [STEP 4 Litologia ADBPO - Raster GeoTiff](gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-adbpo/step-4-litologia-adbpo-raster-geotiff.md)
-  * [STEP 5 Layer Geospaziali aggiuntivi - raster e vettoriali - ADBPO @REST Service](gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-adbpo/step-5-layer-geospaziali-aggiuntivi-raster-e-vettoriali-adbpo-rest-service.md)
+  * [STEP 5 Layer Geospaziali aggiuntivi - raster e vettoriali - ADBPO REST Service](gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-adbpo/step-5-layer-geospaziali-aggiuntivi-raster-e-vettoriali-adbpo-rest-service.md)
   * [STEP 6 Crea e Finalizza il Progetto ADBPO](gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-adbpo/step-6-crea-e-finalizza-il-progetto-adbpo.md)
 
 ***
