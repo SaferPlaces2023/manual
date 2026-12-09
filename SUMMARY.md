@@ -97,3 +97,4 @@
 * [Modulo 8 – Mareggiata a Rimini con SWClone: l'effetto delle barriere](tutorial/modulo-8-mareggiata-rimini-swclone.md)
 * [Modulo 9 – Rotta arginale a Faenza con SWClone](tutorial/modulo-9-rotta-arginale-faenza-swclone.md)
 * [Modulo 10 – Mappare un'alluvione dal satellite con SaferSat](tutorial/modulo-10-safersat-conselice.md)
+* [Modulo 11 – Rotta arginale con vasca di laminazione nel DTM](tutorial/modulo-11-rotta-vasca-conselice.md)
