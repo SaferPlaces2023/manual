@@ -95,3 +95,4 @@
 * [Modulo 6 – Simulazioni avanzate: UNTRIM e swclone](tutorial/modulo-6-untrim-e-swclone.md)
 * [Modulo 7 – Simulare un allagamento costiero con Safer\_COAST](tutorial/modulo-7-allagamento-costiero-safer-coast.md)
 * [Modulo 8 – Mareggiata a Rimini con SWClone: l'effetto delle barriere](tutorial/modulo-8-mareggiata-rimini-swclone.md)
+* [Modulo 9 – Rotta arginale a Faenza con SWClone](tutorial/modulo-9-rotta-arginale-faenza-swclone.md)
