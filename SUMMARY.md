@@ -98,3 +98,6 @@
 * [Modulo 9 – Rotta arginale a Faenza con SWClone](tutorial/modulo-9-rotta-arginale-faenza-swclone.md)
 * [Modulo 10 – Mappare un'alluvione dal satellite con SaferSat](tutorial/modulo-10-safersat-conselice.md)
 * [Modulo 11 – Rotta arginale con vasca di laminazione nel DTM](tutorial/modulo-11-rotta-vasca-conselice.md)
+* [Modulo 12 – Pioggia intensa a Modena con SWClone](tutorial/modulo-12-pluviale-modena-swclone.md)
+* [Modulo 13 – Pioggia intensa a Rimini e vasca di accumulo con UNTRIM](tutorial/modulo-13-pluviale-rimini-vasca.md)
+* [Modulo 14 – Infiltrazione a Rimini: modificare il layer e valutarne l'effetto](tutorial/modulo-14-pluviale-rimini-infiltrazione.md)

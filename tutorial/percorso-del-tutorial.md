@@ -24,6 +24,9 @@ Usiamo due eventi reali del 2024 in Emilia-Romagna: la rotta del **Crostolo** (o
 | [Modulo 9 – Rotta arginale a Faenza con SWClone](modulo-9-rotta-arginale-faenza-swclone.md)             | Simulare con SWClone una rotta del Lamone alla confluenza con il Marzeno: idrogramma di rilascio su 4 ore, punto fuori dall'alveo, allagamento del quartiere di via Renaccio         | 30 min            |
 | [Modulo 10 – Mappare un'alluvione dal satellite con SaferSat](modulo-10-safersat-conselice.md)          | Ricavare da Sentinel-1 le aree allagate e il tirante stimato a Conselice (maggio 2023) e confrontare le acquisizioni del 22 e 23 maggio                                              | 20 min            |
 | [Modulo 11 – Rotta arginale con vasca di laminazione nel DTM](modulo-11-rotta-vasca-conselice.md)       | Scavare nel DTM una vasca da 2 milioni di m³ con lo strumento Holes, simulare con SWClone una rotta di 4 milioni di m³ a nord di Conselice e stimare quanta acqua la vasca trattiene | 30 min            |
+| [Modulo 12 – Pioggia intensa a Modena con SWClone](modulo-12-pluviale-modena-swclone.md)                | Simulare con SWClone un temporale di 40 mm/h per 2 ore su Modena con l'infiltrazione GreenAmpt e leggere il tirante nel tempo, la mappa dei massimi e il valore in un punto          | 40 min            |
+| [Modulo 13 – Pioggia intensa a Rimini e vasca di accumulo](modulo-13-pluviale-rimini-vasca.md)          | Simulare con UNTRIM 80 mm di pioggia su Rimini, aggiungere una vasca di accumulo nel quartiere più allagato e misurarne l'effetto con il Volume Chart                                | 40 min            |
+| [Modulo 14 – Infiltrazione a Rimini](modulo-14-pluviale-rimini-infiltrazione.md)                        | Duplicare e modificare il layer di infiltrazione per rendere più permeabile un quartiere e confrontare i volumi d'acqua con il Volume Chart                                          | 45 min            |
 
 ## Prima di iniziare
 
