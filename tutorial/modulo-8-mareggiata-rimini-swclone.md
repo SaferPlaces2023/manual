@@ -1,26 +1,27 @@
 ---
 description: >-
   Simulare a Rimini una mareggiata che cresce fino a 2 m in 6 ore con SWClone e
-  valutare l'effetto di una barriera di 3 m lungo il lungomare.
+  valutare l'effetto di barriere di 3 m sul lungomare e sul porto canale.
 ---
 
-# Modulo 8 – Mareggiata a Rimini con SWClone: l'effetto di una barriera
+# Modulo 8 – Mareggiata a Rimini con SWClone: l'effetto delle barriere
 
-**Obiettivo:** costruire da zero uno studio di allagamento costiero sul lungomare di Rimini, simulare con il modello idrodinamico **SWClone** un livello del mare che cresce nel tempo e confrontare lo stato di fatto con uno scenario con barriera.
+**Obiettivo:** costruire da zero uno studio di allagamento costiero sul lungomare di Rimini, simulare con il modello idrodinamico **SWClone** un livello del mare che cresce nel tempo e confrontare lo stato di fatto con due scenari con barriere.
 
-**Durata:** circa 30 minuti, simulazioni comprese.
+**Durata:** circa 40 minuti, simulazioni comprese.
 
-**Caso di studio:** Rimini, Marina Centro e lungomare sud. Confrontiamo due scenari:
+**Caso di studio:** Rimini, Marina Centro e lungomare sud. Confrontiamo tre scenari:
 
 1. **Stato di fatto:** il livello del mare cresce linearmente da 0 a **2 m in 6 ore**.
 2. **Con barriera:** stesso evento, con una **barriera di 3 m** lungo il lungomare.
+3. **Barriere sul porto:** alla barriera sul lungomare si aggiungono due muri da 3 m lungo la darsena e le sponde del **porto canale**.
 
-|                | Valore                                                                 |
-| -------------- | ---------------------------------------------------------------------- |
-| Area di studio | Rimini, Marina Centro – lungomare sud (circa 5,2 × 5,0 km)             |
-| Evento         | livello estremo del mare 2,00 m, durata 6 h, idrogramma crescente      |
-| Modello        | SWClone, preset MEDIUM (Tmax 6 h, nl 5 px, Δt 6 s, output ogni 1500 s) |
-| Intervento     | barriera (_wall_) alta 3 m lungo la linea di costa                     |
+|                | Valore                                                                     |
+| -------------- | -------------------------------------------------------------------------- |
+| Area di studio | Rimini, Marina Centro – lungomare sud (circa 5,2 × 5,0 km)                 |
+| Evento         | livello estremo del mare 2,00 m, durata 6 h, idrogramma crescente          |
+| Modello        | SWClone, preset MEDIUM (Tmax 6 h, nl 5 px, Δt 6 s, output ogni 1500 s)     |
+| Interventi     | barriere (_wall_) alte 3 m lungo la linea di costa e lungo il porto canale |
 
 {% hint style="info" %}
 Questo modulo è il seguito naturale del [Modulo 7](modulo-7-allagamento-costiero-safer-coast.md): Safer\_COAST dà in pochi secondi l'estensione massima teorica con un livello del mare costante, SWClone segue invece l'evento nel tempo e tiene conto di durata e forma dell'idrogramma. I tempi di calcolo indicati sono quelli misurati nell'ambiente di test (v0.2.371) e possono variare con il carico della piattaforma e con l'estensione dell'area.
@@ -196,19 +197,82 @@ Nello stesso punto a terra, appena dietro il lungomare (quota del terreno 1,35 m
 
 <figure><img src="../.gitbook/assets/rimini-t26-identify-con.jpg" alt="Identify con barriera"><figcaption><p>Con barriera: nessun allagamento nello stesso punto</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/rimini-t27-control-panel.jpg" alt="Control Panel con i due job completati"><figcaption><p>I due job completati nel Control Panel</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/rimini-t27-control-panel.jpg" alt="Control Panel con i primi due job completati"><figcaption><p>I primi due job completati nel Control Panel</p></figcaption></figure>
 
-## 8.5 Cosa abbiamo imparato
+## 8.5 Aggiungi le barriere sul porto canale
+
+La barriera sul lungomare lascia scoperto il porto: l'acqua risale la darsena e il porto canale ed esce nel quartiere retrostante (zona di via Ortigara e del borgo San Giuliano a mare). In questo paragrafo aggiungi due muri da 3 m lungo la linea di costa del porto e lungo le due sponde del canale.
+
+<figure><img src="../.gitbook/assets/rimini-t28-area-porto-allagata.jpg" alt="Area del porto allagata con la sola barriera sul lungomare"><figcaption><p>Con il solo wall-1, l'area intorno alla darsena e al porto canale resta allagata</p></figcaption></figure>
+
+### Disegna i muri del porto
+
+Con lo strumento **DTM editing tools › Wall** (vedi paragrafo 8.3) disegna due nuove linee:
+
+* **wall-2**: parte dalla costa a ovest del porto, segue il bordo sud della darsena e prosegue lungo la **sponda ovest** del porto canale verso l'interno;
+* **wall-3**: parte dalla testata del molo e segue la **sponda est** del porto canale, parallelo a wall-2.
+
+Tieni i vertici sul bordo della banchina, lato terra, così che il canale resti libero e l'acqua sia contenuta tra i due muri.
+
+<figure><img src="../.gitbook/assets/rimini-t29-barriere-porto.jpg" alt="Muri wall-2 e wall-3 lungo darsena e porto canale"><figcaption><p>I muri wall-2 e wall-3 (3 m) lungo la darsena e le due sponde del porto canale, insieme a wall-1 sul lungomare</p></figcaption></figure>
+
+Per ciascun muro, con il **tasto destro** imposta **Mode** `add` e **Height** `3` m, come nel paragrafo 8.3.
+
+<figure><img src="../.gitbook/assets/rimini-t30-opzioni-wall3.jpg" alt="Opzioni di wall-3"><figcaption><p>Altezza di 3 m anche per wall-3</p></figcaption></figure>
+
+{% hint style="warning" %}
+Fai in modo che i muri si raccordino tra loro e con wall-1 alla testata del molo: un varco anche di pochi metri lascia passare l'acqua. Nel nostro esempio il raccordo tra wall-3 e wall-1 alla punta del molo non è stato chiuso con un quarto muro: controlla questo punto nei risultati.
+{% endhint %}
+
+### Lancia il terzo scenario
+
+Riapri **Source Scenarios › COASTAL** e ripeti i passi del paragrafo 8.2 con nome `COAST_2m_barriera_porto` (2 m, 6 h, idrogramma crescente, SWClone MEDIUM con Tmax 6 h). Nello step **MODIFICATIONS** lascia selezionati tutti e tre i muri.
+
+<figure><img src="../.gitbook/assets/rimini-t31-modifiche-3-muri.jpg" alt="Tre muri selezionati tra le modifiche"><figcaption><p>wall-1, wall-2 e wall-3 inclusi nella simulazione</p></figcaption></figure>
+
+La nota riporta _3 ground modifications_ (wall-1, wall-2, wall-3, tutti da 3 m). Clicca su **RUN**.
+
+<figure><img src="../.gitbook/assets/rimini-t32-nota-porto.jpg" alt="Nota del terzo scenario"><figcaption><p>La nota del terzo scenario, con le tre barriere</p></figcaption></figure>
+
+### Leggi il risultato
+
+Nel gruppo **Coastal** accendi `WD_COAST_2m_barriera_porto`, collegalo alla timeline con ▶ e portala alla fine dell'evento.
+
+<figure><img src="../.gitbook/assets/rimini-t33-risultato-porto.jpg" alt="Risultato con le barriere del porto"><figcaption><p>Con le barriere del porto: l'acqua resta nella darsena e nell'alveo del porto canale, il quartiere retrostante è asciutto</p></figcaption></figure>
+
+Per confronto, lo stesso inquadramento senza barriere:
+
+<figure><img src="../.gitbook/assets/rimini-t34-confronto-senza.jpg" alt="Stesso inquadramento senza barriere"><figcaption><p>Senza barriere: l'acqua esce dalla darsena e dal canale e allaga gli isolati retrostanti</p></figcaption></figure>
+
+Con **Identify**, in un punto del quartiere dietro la darsena, alla fine dell'evento:
+
+| Scenario                                  | Tirante (`WD_…@21000`) |
+| ----------------------------------------- | ---------------------- |
+| Senza barriera                            | **0,21 m**             |
+| Barriere porto (wall-1 + wall-2 + wall-3) | **0,00 m**             |
+
+<figure><img src="../.gitbook/assets/rimini-t35-identify-porto.jpg" alt="Identify con le barriere del porto"><figcaption><p>Identify: nessun allagamento dietro la darsena con le barriere del porto</p></figcaption></figure>
+
+### Confronta i tre scenari
+
+| Scenario                                     | Lungomare e isolati a mare          | Darsena e porto canale                     | Quartiere dietro il porto |
+| -------------------------------------------- | ----------------------------------- | ------------------------------------------ | ------------------------- |
+| Senza barriera                               | Acqua oltre il lungomare (≈ 0,10 m) | Allagati, l'acqua esce sulle banchine      | Allagato (≈ 0,21 m)       |
+| Barriera sul lungomare (wall-1)              | Protetti                            | Allagati                                   | Allagato                  |
+| Barriere su lungomare e porto (wall-1, 2, 3) | Protetti                            | Acqua contenuta nella darsena e nell'alveo | Asciutto                  |
+
+## 8.6 Cosa abbiamo imparato
 
 * Con un livello del mare che sale fino a 2 m in 6 ore, nello stato di fatto l'acqua allaga il **porto canale**, l'**area portuale** e la **fascia di spiaggia**, e in alcuni tratti supera il lungomare entrando nei primi isolati con tiranti di alcuni centimetri.
 * La **barriera di 3 m** lungo il lungomare **impedisce l'ingresso dell'acqua dalla spiaggia**: dietro il muro il tirante si annulla.
-* La barriera **non protegge il porto canale**, da cui l'acqua continua a entrare. Per proteggere anche quest'area servirebbe un intervento dedicato, per esempio una barriera o una paratoia all'imbocco del porto, da valutare con un terzo scenario.
+* Da sola, però, **non protegge il porto canale**. Aggiungendo due muri da 3 m lungo la darsena e le sponde del canale (paragrafo 8.5), l'acqua resta **confinata nell'alveo** e il quartiere retrostante resta asciutto.
+* Il raccordo tra i muri alla testata del molo è il punto critico: in un progetto reale va chiuso e verificato.
 
 {% hint style="info" %}
 **Per approfondire:**
 
 * attiva **Apply damage** per stimare anche i danni economici e confrontarli con lo strumento **Damage**;
-* usa lo strumento **Volume** (_Volume/Damage tools_) per quantificare il volume d'acqua entrato nelle due configurazioni;
+* usa lo strumento **Volume** (_Volume/Damage tools_) per quantificare il volume d'acqua entrato nelle tre configurazioni;
 * prova i preset **SLOW** (più accurato) o **FAST** (più rapido) per valutare la sensibilità ai parametri numerici;
 * rilancia lo stesso evento con **SaferCoast** e confronta l'estensione con quella di SWClone, come descritto nel paragrafo 7.7 del [Modulo 7](modulo-7-allagamento-costiero-safer-coast.md).
 {% endhint %}
@@ -218,7 +282,8 @@ Nello stesso punto a terra, appena dietro il lungomare (quota del terreno 1,35 m
 * [ ] Il dominio include una fascia di mare e **Coastal project** è attivo.
 * [ ] Hai impostato un idrogramma crescente da 0 a 2 m in 6 ore e lanciato SWClone con Tmax 6 h.
 * [ ] Hai disegnato una barriera di 3 m in modalità _add_ e l'hai inclusa nel secondo scenario.
-* [ ] Sai leggere il tirante nello stesso punto nei due scenari con Identify.
+* [ ] Sai leggere il tirante nello stesso punto in scenari diversi con Identify.
 * [ ] Sai spiegare perché la barriera sul lungomare non protegge il porto canale.
+* [ ] Hai aggiunto i muri sul porto canale e verificato che il quartiere dietro la darsena resti asciutto.
 
 **Torna al:** [Percorso del tutorial](percorso-del-tutorial.md)
