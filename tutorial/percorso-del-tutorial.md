@@ -20,6 +20,7 @@ Usiamo due eventi reali del 2024 in Emilia-Romagna: la rotta del **Crostolo** (o
 | [Modulo 5 – Leggere i risultati ed esercizio Traversara](modulo-5-risultati-ed-esercizio-traversara.md) | Animazione, mappe dei massimi, Section, Identify, export e stima del danno; esercizio finale e soluzione dei problemi     | 45 min            |
 | [Modulo 6 – Simulazioni avanzate: UNTRIM e swclone](modulo-6-untrim-e-swclone.md)                       | Rifare la rotta della Traversara con swclone a celle da 10 m, da riga di comando, app locale o API                        | 60 min            |
 | [Modulo 7 – Allagamento costiero con Safer\_COAST](modulo-7-allagamento-costiero-safer-coast.md)        | Simulare una mareggiata sul litorale ravennate, confrontare gli scenari PGRA, attenuare l'ingressione e valutare una duna | 40 min            |
+| [Modulo 8 – Mareggiata a Rimini con SWClone](modulo-8-mareggiata-rimini-swclone.md)                     | Simulare con SWClone un mare che sale fino a 2 m in 6 ore sul lungomare di Rimini e valutare una barriera di 3 m          | 30 min            |
 
 ## Prima di iniziare
 
