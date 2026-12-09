@@ -93,3 +93,4 @@
 * [Modulo 4 – Simulazioni rapide con SaferRain](tutorial/modulo-4-saferrain-fill-and-spill.md)
 * [Modulo 5 – Leggere i risultati ed esercizio Traversara](tutorial/modulo-5-risultati-ed-esercizio-traversara.md)
 * [Modulo 6 – Simulazioni avanzate: UNTRIM e swclone](tutorial/modulo-6-untrim-e-swclone.md)
+* [Modulo 7 – Simulare un allagamento costiero con Safer\_COAST](tutorial/modulo-7-allagamento-costiero-safer-coast.md)
