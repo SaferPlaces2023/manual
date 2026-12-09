@@ -95,7 +95,7 @@ L'effetto che si ottiene è quello di ridurre la quantità di acqua che si accum
 
 Selezionando una vasca compare un cursore con cui si modifica la capacità volumetrica; la vasca si sposta trascinandola.
 
-_Figura da inserire (screenshot 06): vasca di accumulo selezionata con il cursore della capacità volumetrica._
+<figure><img src="../.gitbook/assets/06_Vasca_di_accumulo_selezionata.png" alt=""><figcaption><p><em>vasca di accumulo selezionata con il cursore della capacità volumetrica.</em></p></figcaption></figure>
 
 Misure come le vasche di accumulo "Storage Tank" (Vasca di accumulo) possono essere simulate riducendo il volume d'acqua che scorre lungo la superficie e sono particolarmente rilevanti per le simulazioni di inondazioni pluviali.
 

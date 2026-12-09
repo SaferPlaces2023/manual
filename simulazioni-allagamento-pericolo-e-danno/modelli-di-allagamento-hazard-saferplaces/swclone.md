@@ -16,7 +16,7 @@ Il modello è indicato nella piattaforma con il badge **NEW** (Nuovo) ed è desc
 
 SWClone è disponibile nel passo **MODEL** (Modello) del Wizard delle simulazioni pluviale, fluviale e costiera, alla voce "Select the hydraulic model" (Selezionare il modello idraulico), insieme agli altri modelli di allagamento (Hazard).
 
-_Figura da inserire (screenshot 07): selezione del modello SWClone nel passo MODEL (Modello) del Wizard._
+<figure><img src="../../.gitbook/assets/07_Pluviale_5-MODEL_SWClone_selezione (1).png" alt=""><figcaption><p> <em>selezione del modello SWClone nel passo MODEL (Modello) del Wizard.</em></p></figcaption></figure>
 
 ## Impostazioni del modello
 
