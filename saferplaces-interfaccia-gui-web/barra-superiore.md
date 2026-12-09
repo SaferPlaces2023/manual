@@ -53,7 +53,13 @@ Gli strumenti specifici per le simulazioni di allagamento sono i seguenti:
 * Strumento denominato “_Draw storage tank_” (Disegna serbatoio), per disegnare opzioni di mitigazione come una cisterna/serbatoio d'acqua ( [misure-di-mitigazione-del-rischio-di-alluvione.md](../misure-di-mitigazione/misure-di-mitigazione-del-rischio-di-alluvione.md "mention"))
 * Strumento denominato “_Infiltration Rate_” (Tasso di infiltrazione), per modificare il tasso di infiltrazione del terreno ( [misure-di-mitigazione-del-rischio-di-alluvione.md](../misure-di-mitigazione/misure-di-mitigazione-del-rischio-di-alluvione.md "mention"))
 
-**Modificare gli elementi disegnati.** Per modificare un elemento già disegnato, oltre al menu del tasto destro, con le diverse voci di modifica, sono disponibili i comandi che compaiono intorno alla figura quando viene selezionata. Per le aree di pioggia (_Rain_), i muri (_Wall_) e le buche (_Holes_) i comandi consentono di spostarla (Move), ruotarla (Rotate), ridimensionarla (Resize) ed eliminarla (Delete) e di regolarne il valore con un cursore (altezza, profondità o millimetri di pioggia). Per le vasche di accumulo (_storage tank_) e per i punti di rilascio fluviale (_river event_) è invece presente il solo cursore del volume o della portata; questi elementi si spostano trascinandoli e si eliminano dal menu del tasto destro. Il funzionamento è descritto in [modifica-del-terreno-ground-modification.md](../simulazioni-allagamento-pericolo-e-danno/modifica-del-terreno-ground-modification.md "mention").
+**Modificare gli elementi disegnati.**&#x20;
+
+Per modificare un elemento già disegnato, oltre al menu del tasto destro, con le diverse voci di modifica, sono disponibili i comandi che compaiono intorno alla figura quando viene selezionata.&#x20;
+
+Per le aree di pioggia (_Rain_), i muri (_Wall_) e le buche (_Holes_) i comandi consentono di spostarla (Move), ruotarla (Rotate), ridimensionarla (Resize) ed eliminarla (Delete) e di regolarne il valore con un cursore (altezza, profondità o millimetri di pioggia).&#x20;
+
+Per le vasche di accumulo (_storage tank_) e per i punti di rilascio fluviale (_river event_) è invece presente il solo cursore del volume o della portata; questi elementi si spostano trascinandoli e si eliminano dal menu del tasto destro. Il funzionamento è descritto in [modifica-del-terreno-ground-modification.md](../simulazioni-allagamento-pericolo-e-danno/modifica-del-terreno-ground-modification.md "mention").
 
 {% hint style="info" %}
 Con la combinazione di tasti **CTRL+Z** si annulla l'ultima modifica effettuata sugli elementi disegnati (Undo, Annulla), mentre con **CTRL+Y** si ripristina ciò che era stato annullato (Redo, Ripristina).
@@ -110,7 +116,7 @@ Lo strumento “_SaferSat_” consente all'utente di generare automaticamente la
 
 Cliccando sul pulsante si apre la finestra "SaferSat", che richiede due parametri di input:
 
-* **Event date** (Data dell'evento): data dell'evento di alluvione, campo obbligatorio selezionabile dal calendario. Nel calendario sono cerchiati i giorni per i quali è disponibile un'immagine Sentinel-1 dell'area;
+* **Event date** (Data dell'evento): data dell'evento di alluvione, campo obbligatorio selezionabile dal calendario.&#x20;
 * **Time window** (Finestra temporale): numero di giorni, a partire dalla data dell'evento, in cui il sistema verifica la disponibilità delle immagini satellitari, impostabile con un cursore da 1 a 14 giorni (valore iniziale 7 giorni). Il satellite non acquisisce immagini dell'area tutti i giorni e potrebbe quindi non avere ripreso la data dell'evento: una finestra più ampia aumenta la probabilità di trovare un'acquisizione.
 
 L'area di interesse è il dominio di calcolo attivato, quindi non è necessario definire un'area (bbox) né un DEM. L'elaborazione si avvia con il pulsante **CONFIRM** (Conferma); con **CANCEL** (Annulla) la finestra si chiude senza avviare l'elaborazione.

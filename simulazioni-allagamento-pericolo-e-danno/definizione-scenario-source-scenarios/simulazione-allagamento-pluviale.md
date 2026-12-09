@@ -56,7 +56,7 @@ La pioggia non uniforme è disponibile solo con il modello SaferRain, come indic
 
 Nel secondo passo si può attivare il modulo di infiltrazione nel terreno durante l'esecuzione della simulazione, tramite l'interruttore **Enable GreenAmpt Infiltration Model** (Attiva il modello di infiltrazione Green-Ampt), inizialmente disattivato.
 
-Il Modulo di Infiltrazione si basa sul Modello Green-Ampt e utilizza dati di input dai layer definiti nello [step-3-tasso-di-infiltrazione-raster-geotiff.md](../../gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse/step-3-tasso-di-infiltrazione-raster-geotiff.md "mention") e [step-4-litologia-raster-geotiff.md](../../gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse/step-4-litologia-raster-geotiff.md "mention")
+Il Modulo di Infiltrazione si basa sul Modello Green-Ampt e utilizza dati di input dai layer definiti nello in  [creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-regione-er](../../gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-regione-er/ "mention")
 
 Quando il modello è attivo compare il riquadro **Select Infiltration Rate Layer** (Seleziona il layer del tasso di infiltrazione), con un menù a tendina per scegliere il layer da utilizzare (ad esempio inf\_rate, presente nel gruppo Digital Twin del pannello dei layer).
 

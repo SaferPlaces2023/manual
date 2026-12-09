@@ -12,7 +12,7 @@ description: >-
 
 Si tratta di un modello idrodinamico alle acque basse (_shallow-water_) a elevate prestazioni di calcolo (_hpc_, High Performance Computing), che lavora su una griglia a maglia fine. Come il modello [untrim.md](untrim.md "mention"), considera la dinamica di propagazione dell'allagamento nel tempo.
 
-Il modello è indicato nella piattaforma con il badge **NEW** (Nuovo) ed è descritto come modello sperimentale (_Experimental_).
+Il modello è indicato nella piattaforma con il badge **NEW** (Nuovo).
 
 SWClone è disponibile nel passo **MODEL** (Modello) del Wizard delle simulazioni pluviale, fluviale e costiera, alla voce "Select the hydraulic model" (Selezionare il modello idraulico), insieme agli altri modelli di allagamento (Hazard).
 
@@ -37,6 +37,6 @@ Nella simulazione costiera, con il preset MEDIUM, Tmax è pari a 10 h e Ti a 150
 
 <summary>Riferimenti</summary>
 
-I riferimenti bibliografici del modello SWClone saranno aggiunti non appena disponibili. Un elenco aggiornato delle pubblicazioni relative alla validazione e all'applicazione dei modelli di SaferPlaces è disponibile al seguente [link](https://saferplaces.co/scientifically-proven-hazard-and-damage-modelling/).
+Un elenco aggiornato delle pubblicazioni relative alla validazione e all'applicazione dei modelli di SaferPlaces è disponibile al seguente [link](https://saferplaces.co/scientifically-proven-hazard-and-damage-modelling/).
 
 </details>
