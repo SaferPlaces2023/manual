@@ -35,6 +35,7 @@ Per gestire i punti già inseriti sono disponibili i seguenti comandi, riportati
 * **Right-click** (Clic destro): cliccando con il tasto destro su un punto si apre il menu delle opzioni, descritto di seguito ("Right-click for options", Clic destro per le opzioni).
 * **Click** (Clic): cliccando su un punto lo si seleziona ("Click to select", Cliccare per selezionare).
 * **Shift**: tenendo premuto il tasto Shift si selezionano più punti; con Shift + trascinamento (Shift + Drag) si seleziona un'area.
+* **CTRL+Z** e **CTRL+Y**: con CTRL+Z si annulla l'ultima modifica effettuata sui punti (Undo, Annulla), ad esempio uno spostamento o un'eliminazione, mentre con CTRL+Y si ripristina ciò che era stato annullato (Redo, Ripristina).
 
 Per aggiungere altri punti si utilizza la voce "New" (Nuovo) del menu delle opzioni e si clicca poi sulla mappa nella posizione desiderata.
 
@@ -54,7 +55,7 @@ Cliccando con il tasto destro su un punto si apre il menu delle opzioni, che rip
 * **il volume del rilascio in m³**, definibile tramite la casella di testo con i pulsanti − e +, oppure tramite lo slider "The river overflow volume in m³" (Volume di esondazione del fiume in m³);
 * il comando **Custom release function** (Funzione di rilascio personalizzata), che apre la finestra "Release Hydrograph" (Idrogramma di rilascio) descritta di seguito.
 
-<figure><img src="../../../.gitbook/assets/04_Menu_clic_destro_volume_0 (1).jpg" alt=""><figcaption><p> <em>Menu delle opzioni di un punto appena inserito - volume pari a 0 m³ e anteprima dell'idrogramma vuota</em></p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/04_Menu_clic_destro_volume_0 (1).jpg" alt=""><figcaption><p><em>Menu delle opzioni di un punto appena inserito - volume pari a 0 m³ e anteprima dell'idrogramma vuota</em></p></figcaption></figure>
 
 Digitando un volume nella casella (ad esempio 16000), l'anteprima mostra una barra unica, relativa a 1 ora, con l'indicazione del volume ("16k m³"), e lo slider si sposta di conseguenza. Il volume è salvato automaticamente ("Features saved successfully").
 
@@ -83,11 +84,11 @@ Aprendo la finestra per un punto con volume già impostato (ad esempio 16.000 m�
 
 <figure><img src="../../../.gitbook/assets/07_Release_Hydrograph_16000_1h.jpg" alt=""><figcaption><p>apertura iniziale</p></figcaption></figure>
 
-Suddividendo il rilascio in più ore è possibile scegliere  le tre opzioni
+Suddividendo il rilascio in più ore è possibile scegliere le tre opzioni
 
-* **Generate uniform release** (Genera rilascio uniforme),&#x20;
-* &#x20;**Generate decreasing release** (Genera rilascio decrescente),&#x20;
-* &#x20;**Generate typical breach release** (Genera rilascio tipico di rottura)
+* **Generate uniform release** (Genera rilascio uniforme),
+* **Generate decreasing release** (Genera rilascio decrescente),
+* **Generate typical breach release** (Genera rilascio tipico di rottura)
 
 <figure><img src="../../../.gitbook/assets/13_Release_Hydrograph_uniforme_3h.jpg" alt=""><figcaption><p><strong>Generate uniform release</strong> (Genera rilascio uniforme)</p></figcaption></figure>
 
@@ -121,7 +122,7 @@ Ad esempio, definendo tre punti di rilascio, riverevent-1 (16.000 m³ in 1 ora),
 <figure><img src="../../../.gitbook/assets/10_Wizard_step1_tre_punti_durate_diverse.jpg" alt=""><figcaption><p>Volume e durata dei singoli punti di rilascio</p></figcaption></figure>
 
 {% hint style="warning" %}
-**In caso di punti con durate diverse, per il modello UnTrim la durata della simulazione (Tmax) deve essere pari o superiore alla durata del rilascio più lungo.**
+**In caso di punti con durate diverse, per i modelli UnTrim e SWClone la durata della simulazione (Tmax) deve essere pari o superiore alla durata del rilascio più lungo.**
 {% endhint %}
 
 #### Ritorno al Wizard

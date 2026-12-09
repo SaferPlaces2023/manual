@@ -1,5 +1,6 @@
 ---
 description: Mappe di intensità delle precipitazioni
+hidden: true
 ---
 
 # 🛠️ Safer003

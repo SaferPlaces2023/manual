@@ -8,9 +8,6 @@ La piattaforma dispone dei seguenti modelli
 
 * [safer\_rain.md](safer_rain.md "mention")
 * [untrim.md](untrim.md "mention")
+* [swclone.md](swclone.md "mention")&#x20;
 * [safer\_coast.md](safer_coast.md "mention")
-* &#x20;[safer\_river.md](safer_river.md "mention")
-
-
-
-<br>
+* [safer\_river.md](safer_river.md "mention")

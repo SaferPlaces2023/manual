@@ -1,5 +1,6 @@
 ---
 description: Generazione di un DEM ad alta risoluzione
+hidden: true
 ---
 
 # 🛠️ Safer002

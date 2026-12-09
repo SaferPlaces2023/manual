@@ -64,6 +64,7 @@
   * [💧 UNTRIM](simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/untrim.md)
   * [💦 Safer\_RIVER](simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/safer_river.md)
   * [🏖️ Safer\_COAST](simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/safer_coast.md)
+  * [🌊 SWClone](simulazioni-allagamento-pericolo-e-danno/modelli-di-allagamento-hazard-saferplaces/swclone.md)
 * [🏚️ Modello di Danno Economico - Safer\_DAMAGE](simulazioni-allagamento-pericolo-e-danno/modello-di-danno-economico-safer_damage.md)
 
 ## 📊 RISULTATI
@@ -78,7 +79,7 @@
 ## 📡 Analisi satellitari
 
 * [📘 Descrizione delle funzioni satellitari](analisi-satellitari/descrizione-delle-funzioni-satellitari.md)
-* [🛠️ Safer001](analisi-satellitari/safer001.md)
+* [🛠️ SaferSat](analisi-satellitari/safersat.md)
 * [🛠️ Safer002](analisi-satellitari/safer002.md)
 * [🛠️ Safer003](analisi-satellitari/safer003.md)
 
