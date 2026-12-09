@@ -16,9 +16,9 @@ Il primo elemento delle attività nel pannello a sinistra è denominato _Source 
 
 Sono stati sviluppati modelli innovativi ed efficienti per tutte e tre le fonti di allagamento:
 
-* [Pluviale](simulazione-allagamento-pluviale.md) - RAINFALL Determinato da pioggie intense per assegnata durata :cloud\_rain:
+* [Pluviale](simulazione-allagamento-pluviale.md) - RAINFALL Determinato da piogge intense di assegnata durata :cloud\_rain:
 * [Fluviale](simulazione-allagamento-fluviale/) - RIVER Determinato da rilasci volumetrici per Breccia/Rottura Arginale o Sormonto :wavy\_dash:
-* [Costiero](simulazione-allagamento-costiero.md) -COASTAL Determinato dal livello del mare come combinazione di Storm Surge, Marea e Onda. :ocean:
+* [Costiero](simulazione-allagamento-costiero.md) - COASTAL Determinato dal livello del mare come combinazione di Storm Surge, Marea e Onda. :ocean:
 
 {% hint style="info" %}
 Una guida passo-passo aiuterà l'utente a inserire tutte le informazioni necessarie per calcolare il rischio di alluvione e i relativi danni. L'utente potrà creare uno scenario climatico che rifletta le condizioni storiche, attuali o future.

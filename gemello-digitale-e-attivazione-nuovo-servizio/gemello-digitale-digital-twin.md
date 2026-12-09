@@ -31,7 +31,7 @@ layout:
 
 Per avviare un nuovo progetto o servizio sulla piattaforma Saferplaces, è necessario generare un Digital Twin dell'area di interesse.
 
-<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption><p>Digital Replica </p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption><p>Digital Twin (Gemello Digitale)</p></figcaption></figure>
 
 {% content-ref url="creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse/" %}
 [creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse](creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse/)
@@ -55,7 +55,7 @@ La piattaforma è ottimizzata per lavorare con dati DEM LIDAR ad alta risoluzion
 
 I DTM pre-caricati e disponibili a livello nazionale sono:
 
-* LIDAR Ministero dell'Ambiente - [Piano Nazionale di Telerilevament](https://sim.mase.gov.it/portalediaccesso/mappe/#/viewer/new)o
+* LIDAR Ministero dell'Ambiente - [Piano Nazionale di Telerilevamento](https://sim.mase.gov.it/portalediaccesso/mappe/#/viewer/new)
 * DTM [TINITALY](https://tinitaly.pi.ingv.it/Download_Area1_1.html)
 * LIDAR Regione Emilia Romagna
 * LIDAR Regione Veneto
@@ -82,7 +82,7 @@ In alternativa, l'utente può caricare informazioni specifiche direttamente sull
 
 Questo layer rappresenta la capacità di infiltrazione del suolo, collegata alla classificazione dell'uso del suolo. In particolare, l'uso del suolo urbanizzato o industriale avrà un tasso di infiltrazione vicino allo zero, mentre il suolo agricolo o le aree verdi avranno un tasso vicino a uno.
 
-Nella creazione del Digital Twin, Saferplaces utilizza il layer di uso del suolo a 10 m fornito da ESA ([The European Space Agency (ESA) WorldCover 10 m 2021](https://esa-worldcover.org/)) .
+Nella creazione del Digital Twin, Saferplaces utilizza il layer di uso del suolo a 10 m fornito da ESA ([The European Space Agency (ESA) WorldCover 10 m 2021](https://esa-worldcover.org/)).
 
 Per l'area della Regione Emilia Romagna si utilizza il mosaico dell'uso del suolo da CORINE LAND COVER.
 
@@ -102,7 +102,7 @@ Questa informazione è un input per il modello di infiltrazione di Green-Ampt, i
 
 Il dato tessiturale è integrato nella piattaforma Saferplaces, con copertura globale e risoluzione spaziale di 100 m, ed è fornito da [OpenLandMap](https://opengeohub.org/about-openlandmap/).
 
-Per la Regione Emilia Romagna, sono disponibili classi tessiturali fornite dal [Servizio Geologico](https://mappegis.regione.emilia-romagna.it/gstatico/documenti/dati_pedol/tessitura_pianura.pdf). Inoltre, se l'utente dispone di dati più dettagliati, può utilizzare la funzione UPLOAD per caricare uno shapefile vettoriale con le classi di uso del suolo.
+Per la Regione Emilia Romagna, sono disponibili classi tessiturali fornite dal [Servizio Geologico](https://mappegis.regione.emilia-romagna.it/gstatico/documenti/dati_pedol/tessitura_pianura.pdf). Inoltre, se l'utente dispone di dati più dettagliati, può utilizzare la funzione UPLOAD per caricare uno shapefile vettoriale con le classi tessiturali.
 
 </details>
 
@@ -118,7 +118,7 @@ Nella fase di attivazione del servizio è possibile acquisire automaticamente i 
 
 <summary>Immagini Satellitari</summary>
 
-Le funzioni si processamento dei dati satellitari consentono di estrarre automaticamente le aree allagate analizzando le immagini [Copernicus Sentinel](https://dataspace.copernicus.eu/explore-data/data-collections) sia ottiche che SAR.
+Le funzioni di processamento dei dati satellitari consentono di estrarre automaticamente le aree allagate analizzando le immagini [Copernicus Sentinel](https://dataspace.copernicus.eu/explore-data/data-collections) sia ottiche che SAR.
 
 </details>
 
@@ -136,4 +136,3 @@ Il wizard di attivazione richiede all'utente di selezionare tra i dati disponibi
 
 I dati climatici e le immagini satellitari vengono caricati in background durante l'attivazione del progetto.
 {% endhint %}
-

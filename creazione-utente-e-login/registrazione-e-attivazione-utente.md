@@ -29,7 +29,7 @@ layout:
 
 # 💡 Registrazione e Attivazione Utente
 
-La Registrazione e l'attivazione dell'utente può essere richiesta cliccando "CREATE AN ACCOUNT" (Crea un account) presente in basso nella finestra di LOGIN (Accesso)
+La registrazione e l'attivazione dell'utente possono essere richieste cliccando su "CREATE AN ACCOUNT" (Crea un account), presente in basso nella finestra di LOGIN (Accesso).
 
 <figure><img src="../.gitbook/assets/image (42).png" alt=""><figcaption><p>Pagina di Log in - CREAZIONE ACCOUNT</p></figcaption></figure>
 
@@ -38,7 +38,7 @@ La Registrazione e l'attivazione dell'utente può essere richiesta cliccando "CR
 <summary>Form di Registrazione Utente</summary>
 
 Compilando il Form di Registrazione l'utente chiede l'attivazione della piattaforma SaferPlaces.\
-Dopo l'approvazione della Registrazione l'utente riceverà le credenziali (UserName e Password) via email (Controllare SPAM Folder, cartella della posta indesiderata)
+Dopo l'approvazione della registrazione l'utente riceverà le credenziali (username e password) via email (controllare lo SPAM Folder, la cartella della posta indesiderata).
 
 </details>
 

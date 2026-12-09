@@ -1,5 +1,5 @@
 ---
-description: Versione v0.2.372
+description: Versione v0.2.373
 cover: .gitbook/assets/Asset 10.jpg
 coverY: 0
 layout:

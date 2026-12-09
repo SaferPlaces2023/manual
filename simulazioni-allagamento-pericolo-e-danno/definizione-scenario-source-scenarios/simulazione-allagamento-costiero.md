@@ -5,7 +5,7 @@ Nella sezione "_Coastal scenario_" (Scenario costiero) è possibile creare e def
 * Livello di Marea (Tide)
 * Livello da Storm Surge (Sovralzo meteorologico)
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FQsWfFu8p3BnxpG4ntmcZ%2FESL.png?alt=media&#x26;token=156bc9fb-01db-4023-9f0f-2b72d7d8dca5" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ESL.png" alt=""><figcaption></figcaption></figure>
 
 ## COASTAL - SIMULAZIONE ALLAGAMENTO COSTIERO
 
@@ -40,7 +40,7 @@ Sotto i due valori il grafico "Sea level (m) over 6 hours" (Livello del mare in 
 La piattaforma segnala che la durata dell'evento e l'idrogramma del livello del mare sono ignorati dal modello safer-coast ("The event duration and the sea level hydrogram are ignored by the safer-coast model"). Tali informazioni sono quindi utili con i modelli idrodinamici UnTrim e SWClone.
 {% endhint %}
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FpcSe0LjMobQ9ew8796e2%2F01_Coastal_1-ESL.png?alt=media&#x26;token=dbef5ea4-0e5e-48ff-9f51-64e805239eec" alt=""><figcaption><p>1-ESL: livello del mare estremo, durata dell'evento e grafico del livello del mare.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/01_Coastal_1-ESL.png" alt=""><figcaption><p>1-ESL: livello del mare estremo, durata dell'evento e grafico del livello del mare.</p></figcaption></figure>
 
 </details>
 
@@ -65,7 +65,7 @@ Se la simulazione viene eseguita con muri e/o buche selezionati, nella cartella 
 Con la combinazione di tasti **CTRL+Z** si annulla l'ultima modifica effettuata sugli elementi disegnati (Undo, Annulla), mentre con **CTRL+Y** si ripristina ciò che era stato annullato (Redo, Ripristina). Muri e buche selezionati sulla mappa mostrano inoltre i comandi per spostarli, ruotarli, ridimensionarli ed eliminarli, descritti nella pagina indicata sopra.
 {% endhint %}
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FHpgr2atAFCmZlFMcxW3N%2F02_Coastal_2-MODIFICATIONS.png?alt=media&#x26;token=622e3aac-d7ab-4f75-a6eb-cc437b27354d" alt=""><figcaption><p>2-MODIFICATIONS: selezione delle modifiche del terreno da simulare.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/02_Coastal_2-MODIFICATIONS.png" alt=""><figcaption><p>2-MODIFICATIONS: selezione delle modifiche del terreno da simulare.</p></figcaption></figure>
 
 </details>
 
@@ -86,7 +86,7 @@ I modelli di allagamento Costiero disponibili sono:
 
 [swclone.md](../modelli-di-allagamento-hazard-saferplaces/swclone.md "mention") - Modello idrodinamico sperimentale (badge NEW), più veloce e performante, che lavora su una griglia fine e permette simulazioni ad alta risoluzione, considerando la dinamica di propagazione dell'allagamento nel tempo
 
-Selezionando uno dei modelli compare il riquadro **Settings** (Impostazioni), in cui definire i parametri descritti nella sezione dedicata, più avanti in questa pagina.
+Selezionando uno dei modelli compare il riquadro **Settings** (Impostazioni), in cui definire i parametri descritti nel paragrafo "Definizione dei parametri del modello di calcolo, da definirsi in: Modello di calcolo (3-MODEL)" di questa stessa pagina.
 
 L'attivazione del modello di calcolo del Danno Economico procede attivando l'interruttore "Apply damage" (Applica danno), che stima il danno economico a edifici e beni a partire dalla profondità dell'acqua simulata.
 
@@ -107,7 +107,7 @@ In questa sezione del Wizard, alla voce "Add a note to describe this simulation"
 
 L'utente, tramite il pulsante **EDIT NOTE** (Modifica nota), può aggiungere o togliere dettagli descrittivi alla nota, entro il limite di 1024 caratteri.
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FwlwptQHPqmfwWEwuN6nB%2F04_Coastal_4-NOTE.png?alt=media&#x26;token=b10ab77b-ada1-48c7-bdf2-7ad97d9d2202" alt=""><figcaption><p>4-NOTE: nota automatica della simulazione e pulsante RUN.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/04_Coastal_4-NOTE.png" alt=""><figcaption><p>4-NOTE: nota automatica della simulazione e pulsante RUN.</p></figcaption></figure>
 
 </details>
 
@@ -120,20 +120,20 @@ L'utente, tramite il pulsante **EDIT NOTE** (Modifica nota), può aggiungere o t
 * **Enable Tan(α)** (Abilita Tan(α)): attiva la pendenza media della spiaggia, espressa come tangente dell'angolo α ("Tan(α) - mean angle of beach", valore iniziale 0.002). Se abilitata, tale pendenza sovrascrive il DEM dove il DEM è più basso. Questa opzione consente di attenuare l'avanzamento del livello del mare, ipotizzando un DTM virtuale pari al massimo tra il valore reale del DTM e il valore di un piano inclinato con pendenza α a partire dalla linea di costa (ref. [https://nhess.copernicus.org/articles/16/181/2016/](https://nhess.copernicus.org/articles/16/181/2016/));
 * **Enable Cotg(β)** (Abilita Cotg(β)), alla voce **Metodo Perini**: attiva il parametro Cotg(β) (valore iniziale 0.002).
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FG2O2DHNUk4BR0IUN7Qzc%2F05_Coastal_3-MODEL_SaferCoast_impostazioni.png?alt=media&#x26;token=f6c72980-5e0c-4796-834c-d87aed041bdc" alt=""><figcaption><p><em>Impostazioni del modello SaferCoast: Tan(α) e Cotg(β).</em></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/05_Coastal_3-MODEL_SaferCoast_impostazioni.png" alt=""><figcaption><p><em>Impostazioni del modello SaferCoast: Tan(α) e Cotg(β).</em></p></figcaption></figure>
 
 **Modello UnTrim:** se si sceglie il modello idrodinamico UnTrim, nel riquadro **Settings** (Impostazioni) è possibile scegliere un preset (Preset for Untrim simulation parameters, cioè parametri predefiniti di simulazione): **SLOW** (Lento), **MEDIUM** (Medio), **FAST** (Veloce) oppure **CUSTOM** (Personalizzato). Con CUSTOM i parametri si definiscono tramite gli slider seguenti:
 
 * **tmax - Max time of simulation** (Durata massima della simulazione, in ore, da 1 h a 48 h; valore iniziale 10 h): selezionare una durata pari o superiore a quella dell'evento di livello del mare che si vuole simulare.
 * **Manning Coefficient** (Coefficiente di Manning, adimensionale; valore iniziale 0.06): coefficiente di attrito uniforme ipotizzato nel dominio di calcolo. Il valore è indicato con la dicitura "smaller is faster" (un valore più piccolo rende il calcolo più veloce) e accompagnato dalla descrizione del tipo di superficie corrispondente (ad esempio "Rocky, mountain streams", torrenti rocciosi di montagna, intervallo 0.03-0.06). L'interruttore **Set Manning Coefficient** (Imposta il coefficiente di Manning) consente di definire il valore.
-* **nl - The number of pixel for each element side** (Numero di pixel per ogni lato dell'elemento, da 5 a 100; valore iniziale 50): la cella di calcolo è formata da nl x nl pixel. Per esempio, scegliendo 50 con una risoluzione Lidar di 2 m si ottiene una cella di 100 m; la piattaforma riporta il numero totale di celle e la loro dimensione (ad esempio "Total of 990 grid cells of size 100m x 100m", cioè 990 celle di 100 m x 100 m). Per Lidar a risoluzione 1-2 m, si consigliano valori tra 20 e 50. La dimensione della cella influisce sul numero totale di celle, che a sua volta incide sul tempo di calcolo. Si consiglia di mantenere le celle sotto le 20.000 per tempi di calcolo gestibili (3 minuti per ogni ora di simulazione).
+* **nl - The number of pixel for each element side** (Numero di pixel per ogni lato dell'elemento, da 5 a 100; valore iniziale 50): la cella di calcolo è formata da nl x nl pixel. Per esempio, scegliendo 50 con una risoluzione Lidar di 2 m si ottiene una cella di 100 m; la piattaforma riporta il numero totale di celle e la loro dimensione (ad esempio "Total of 990 grid cells of size 100m x 100m", cioè 990 celle di 100 m x 100 m). Per Lidar a risoluzione 1-2 m, si consigliano valori tra 20 e 50. La dimensione della cella influisce sul numero totale di celle, che a sua volta incide sul tempo di calcolo. Si consiglia di mantenere le celle sotto le 20.000 per tempi di calcolo gestibili; il tempo previsto per la simulazione è indicato nel riquadro **Summary** (Riepilogo).
 * **Delta T - Time simulation step** (Passo di integrazione numerico, da 6 secondi a 15 minuti; valore iniziale 30 secondi): un passo più piccolo rende la simulazione più precisa ma più lenta.
 * **Ti - Time shoot interval** (Intervallo di tempo per gli output, da 1 minuto a 3 ore; valore iniziale 3600 secondi): definisce l'intervallo con cui vengono prodotti gli output. La piattaforma indica il numero di risultati ottenuti (ad esempio "A shoot of simulation is made every 3600s for a total of 10 shoots", cioè un salvataggio ogni 3600 secondi per un totale di 10 salvataggi).
 * **Interpolation (IDW)** (Interpolazione IDW, ovvero Inverse Distance Weighting, pesatura inversa della distanza): l'interruttore **Apply interpolation** (Applica interpolazione), inizialmente disattivato, permette di interpolare i risultati della simulazione con questo metodo.
 
 In fondo al riquadro un **Summary** (Riepilogo) riassume i parametri scelti (Tmax, Manning, nl, Delta T, Ti, Interpolation IDW e Damage model) e indica il **tempo previsto per la simulazione** ("Expected time for simulation", ad esempio 6 minuti). Il valore di Tmax può essere modificato anche direttamente dal riepilogo con i pulsanti + e -.
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FrzJjCTQOzNVZbmahDxxV%2F06_Coastal_3-MODEL_UnTrim.png?alt=media&#x26;token=cb0647c9-694a-4578-98b6-5214e41c8fe4" alt=""><figcaption><p><em>Impostazioni del modello UnTrim: preset, parametri e riepilogo.</em></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/06_Coastal_3-MODEL_UnTrim.png" alt=""><figcaption><p><em>Impostazioni del modello UnTrim: preset, parametri e riepilogo.</em></p></figcaption></figure>
 
 **Modello SWClone:** il modello SWClone, un modello idrodinamico più veloce e performante che permette simulazioni ad alta risoluzione, propone gli stessi preset **SLOW** (Lento), **MEDIUM** (Medio), **FAST** (Veloce) e **CUSTOM** (Personalizzato). Il riquadro **Summary** (Riepilogo) riporta i parametri Tmax, Manning, nl, Delta T, Ti e Damage model; con il preset MEDIUM nello scenario costiero i valori sono Tmax 10 h, Manning 0.06, nl 5 pixel, Delta T 6 s e Ti 1500 s (24 salvataggi). La descrizione completa del modello è nella pagina [swclone.md](../modelli-di-allagamento-hazard-saferplaces/swclone.md "mention").
 
@@ -161,6 +161,6 @@ Il calcolo del danno economico viene eseguito inizialmente con le seguenti ipote
 Cliccando sul pulsante **RUN** (Esegui) dell'ultimo passo, 4-NOTE, l'utente attiva l'esecuzione della simulazione creata. Con il pulsante **BACK** (Indietro) si torna al passo precedente e con **CANCEL** (Annulla) si chiude il Wizard senza avviare la simulazione.\
 Dopo il lancio, il Pannello di Controllo (Control Panel) visualizzerà l'esecuzione del processo con lo stato di avanzamento.
 
-<img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FRHQ8uAFCmyiV7YV7yzir%2Fcontrol_panel.png?alt=media&#x26;token=93ca581b-471c-4ddb-b793-708c85ec6a20" alt="" data-size="original">
+<img src="../../.gitbook/assets/control_panel.png" alt="" data-size="original">
 
 </details>

@@ -1,6 +1,6 @@
 # 💦 Simulazione Allagamento Fluviale
 
-_Dal menu "Source Scenarios" (Scenari sorgente), selezionando la voce "RIVER" (Fluviale)_, è possibile definire e generare uno scenario di allagamento fluviale. Questo può derivare da un rilascio volumetrico, una rottura arginale o sormonto (overtopping), con la fuoriuscita di un flusso o volume d'acqua entro un intervallo di tempo specifico.
+_Dal menù "Source Scenarios" (Scenari sorgente), selezionando la voce "RIVER" (Fluviale)_, è possibile definire e generare uno scenario di allagamento fluviale. Questo può derivare da un rilascio volumetrico, una rottura arginale o sormonto (overtopping), con la fuoriuscita di un flusso o volume d'acqua entro un intervallo di tempo specifico.
 
 I rilasci sono identificati come Sorgenti Puntiformi e possono essere definiti posizionandoli lungo gli argini del tratto fluviale oggetto della simulazione.
 
@@ -13,10 +13,10 @@ Per individuare con precisione il punto di rilascio, è possibile attivare il la
 
 Questo layer suddivide il dominio di calcolo in sotto-bacini idrologici e aiuta a determinare in quale bacino il rilascio volumetrico causerà inondazioni.
 
-Per facilitare la localizzazione del punto di rilascio è possibile attivare il layer degli argini ( [step-3-argini-embankments\_rer.md](../../../gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-regione-er/step-3-argini-embankments_rer.md "mention"))
+Per facilitare la localizzazione del punto di rilascio è possibile attivare il layer degli argini ( [argini-embankments\_rer.md](../../../gemello-digitale-e-attivazione-nuovo-servizio/creazione-digital-twin-e-attivazione-del-servizio-nellarea-di-interesse-solo-utenti-regione-er/argini-embankments_rer.md "mention"))
 {% endhint %}
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2F08s3G5rq1L8C1rAmwlEQ%2Fwatershed.png?alt=media&#x26;token=fbcae475-e448-4b93-96cd-364394f22315" alt=""><figcaption><p>Visualizzazione del layer watersheds.labels</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watershed.png" alt=""><figcaption><p>Visualizzazione del layer watersheds.labels</p></figcaption></figure>
 
 ## RIVER: - SIMULAZIONE ALLAGAMENTO FLUVIALE
 
@@ -28,7 +28,7 @@ La procedura guidata - Wizard si articola in cinque step: RIVER EVENTS (Eventi f
 
 Nella parte alta del Wizard, accanto alla dicitura "Fluvial scenario" (Scenario fluviale), si trova il campo "job name" (nome del lavoro), compilato automaticamente con un nome composto dalla sigla RIVER seguita da un numero. Il nome assegnato automaticamente alla simulazione può essere modificato. Si consiglia di utilizzare caratteri standard e numeri senza spazi o simboli.
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FlRSBkjJxWofScuQp8fqy%2Fjob_name.png?alt=media&#x26;token=074a987d-2c66-42c0-8a63-e248549fcae1" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/job_name.png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -42,17 +42,17 @@ Nel riquadro "Select River Points to simulate" (Seleziona i punti fluviali da si
 
 È possibile generare e localizzare molteplici eventi di rilascio fluviale, determinati da Rottura Arginale o Sormonto Arginale, utilizzando il pulsante "NEW" (Nuovo), che attiva lo strumento River sulla mappa.
 
-L'uso dello strumento è descritto nel paragrafo "**Strumento River - Definizione dei punti di rilascio fluviale**", più avanti in questa pagina.
+L'uso dello strumento è descritto nella pagina [definizione-dei-punti-di-rilascio-fluviale.md](definizione-dei-punti-di-rilascio-fluviale.md "mention") (paragrafo "**Strumento River - Definizione dei punti di rilascio fluviale**").
 
 {% hint style="info" %}
-Con la combinazione di tasti **CTRL+Z** si annulla l'ultima modifica effettuata sui punti di rilascio (Undo, Annulla), anche l'eliminazione di un punto, mentre con **CTRL+Y** si ripristina ciò che era stato annullato (Redo, Ripristina). Selezionando un punto di rilascio compare un cursore con cui si modifica il volume; il punto si sposta trascinandolo e si elimina dal menu del tasto destro, come descritto in [definizione-dei-punti-di-rilascio-fluviale.md](definizione-dei-punti-di-rilascio-fluviale.md "mention").
+Con la combinazione di tasti **CTRL+Z** si annulla l'ultima modifica effettuata sui punti di rilascio (Undo, Annulla), anche l'eliminazione di un punto, mentre con **CTRL+Y** si ripristina ciò che era stato annullato (Redo, Ripristina). Selezionando un punto di rilascio compare un cursore con cui si modifica il volume; il punto si sposta trascinandolo e si elimina dal menù del tasto destro, come descritto in [definizione-dei-punti-di-rilascio-fluviale.md](definizione-dei-punti-di-rilascio-fluviale.md "mention").
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/09_Fluviale_punto_di_rilascio_selezionato.png" alt=""><figcaption><p><em>punto di rilascio fluviale selezionato, con il cursore del volume.</em></p></figcaption></figure>
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FBOBWQhRUMR33roVjIr3A%2F01_Wizard_step1_River_events.jpg?alt=media&#x26;token=ff0f506d-2e31-4fe1-83ab-fb9a79ee6d45" alt=""><figcaption><p>Step 1 - RIVER EVENTS (Eventi fluviali)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/01_Wizard_step1_River_events.jpg" alt=""><figcaption><p>Step 1 - RIVER EVENTS (Eventi fluviali)</p></figcaption></figure>
 
-Ogni punto di rilascio ha un proprio volume e una propria durata: non è necessario che tutti i punti abbiano la stessa durata. Per ciascun punto, la durata in ore (h) e la distribuzione oraria del volume si definiscono con la funzione di rilascio personalizzata, descritta nel paragrafo dedicato.
+Ogni punto di rilascio ha un proprio volume e una propria durata: non è necessario che tutti i punti abbiano la stessa durata. Per ciascun punto, la durata in ore (h) e la distribuzione oraria del volume si definiscono con la funzione di rilascio personalizzata, descritta nella pagina [definizione-dei-punti-di-rilascio-fluviale.md](definizione-dei-punti-di-rilascio-fluviale.md "mention").
 
 </details>
 
@@ -74,7 +74,7 @@ I pulsanti disponibili sono:
 Se la simulazione viene eseguita con muri e/o buche selezionati, nella cartella con il nome della simulazione, insieme ai risultati, viene posizionato anche il nuovo DTM modificato con le modifiche indicate (layer LIDAR\_RER\_ seguito dal nome della simulazione e dal suffisso .edited). Insieme al DTM modificato vengono creati anche i layer streams, watersheds.labels e bluespots.labels, calcolati sul nuovo DTM. Senza modifiche selezionate questi layer non vengono creati.
 {% endhint %}
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FfV0kWgXgFF0w7JDzXGiO%2F02_Wizard_step2_Ground_modifications.jpg?alt=media&#x26;token=bf7fee11-cc67-4993-a820-a0fda5931153" alt=""><figcaption><p>Step 2 - "GROUND MODIFICATIONS" (Modifiche del terreno)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/02_Wizard_step2_Ground_modifications.jpg" alt=""><figcaption><p>Step 2 - "GROUND MODIFICATIONS" (Modifiche del terreno)</p></figcaption></figure>
 
 Per approfondimenti si rimanda alla pagina [modifica-del-terreno-ground-modification.md](../../modifica-del-terreno-ground-modification.md "mention").
 
@@ -97,10 +97,10 @@ Nel riquadro "Select Storage Tanks to simulate with" (Seleziona le vasche di acc
 {% hint style="info" %}
 Con la combinazione di tasti **CTRL+Z** si annulla l'ultima modifica effettuata sulle vasche (Undo, Annulla), mentre con **CTRL+Y** si ripristina ciò che era stato annullato (Redo, Ripristina).
 
-Selezionando una vasca compare un cursore con cui si modifica la capacità volumetrica; la vasca si sposta trascinandola e si elimina dal menu del tasto destro.
+Selezionando una vasca compare un cursore con cui si modifica la capacità volumetrica; la vasca si sposta trascinandola e si elimina dal menù del tasto destro.
 {% endhint %}
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FGuNQfDpbKTYI102nqYJV%2F03_Wizard_step3_Storage.jpg?alt=media&#x26;token=c134c78e-3088-4594-b889-90ccda728b22" alt=""><figcaption><p>Step 3 - "STORAGE" (Vasche di accumulo)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/03_Wizard_step3_Storage.jpg" alt=""><figcaption><p>Step 3 - "STORAGE" (Vasche di accumulo)</p></figcaption></figure>
 
 </details>
 
@@ -131,11 +131,11 @@ Nel caso si selezioni il modello [untrim.md](../../modelli-di-allagamento-hazard
 
 In fondo alla sezione, il riquadro "Summary" (Riepilogo) mostra i valori impostati e il "Expected time for simulation" (Tempo di simulazione previsto).
 
-<figure><img src="../../../.gitbook/assets/10_Fluviale_4-MODEL_SWClone_selezione.png" alt=""><figcaption><p>Step 4 - MODEL (Modello) - Saferplaces, Untrim , SWClone</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/10_Fluviale_4-MODEL_SWClone_selezione.png" alt=""><figcaption><p>Step 4 - MODEL (Modello): SaferRain, UnTrim, SWClone</p></figcaption></figure>
 
 L'attivazione del modello di calcolo del Danno Economico avviene portando su "on" l'interruttore "Apply damage" (Applica danno)
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FkBeqbhToFdNDjzrzT4oU%2Frain_fluvial.png?alt=media&#x26;token=ea3d5818-ef41-4cc4-b951-710129dedbc3" alt=""><figcaption><p>Apply damage</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/rain_fluvial.png" alt=""><figcaption><p>Apply damage</p></figcaption></figure>
 
 </details>
 
@@ -147,9 +147,9 @@ L'attivazione del modello di calcolo del Danno Economico avviene portando su "on
 
 Selezionando il modello SaferRain non sono necessari ulteriori parametri: non compare la sezione "Settings" (Impostazioni) e resta disponibile soltanto l'interruttore "Apply damage" (Applica danno).
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FCHzbslL4rVzKnG37nRwE%2F07_Wizard_step4_SaferRain.jpg?alt=media&#x26;token=15bb24a3-c59a-4bec-844d-0352369facca" alt=""><figcaption><p>seleziona modello - SaferRain</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/07_Wizard_step4_SaferRain (1).jpg" alt=""><figcaption><p>seleziona modello - SaferRain</p></figcaption></figure>
 
-**Modello UNTRIM:** Se si sceglie il modello idrodinamico UnTrim, nel riquadro "Settings" (Impostazioni) è possibile scegliere un preset ("Preset for Untrim simulation parameters", cioè parametri predefiniti di simulazione): **SLOW** (Lento), **MEDIUM** (Medio), **FAST** (Veloce) oppure **CUSTOM** (Personalizzato).
+**Modello UnTrim:** Se si sceglie il modello idrodinamico UnTrim, nel riquadro "Settings" (Impostazioni) è possibile scegliere un preset ("Preset for Untrim simulation parameters", cioè parametri predefiniti di simulazione): **SLOW** (Lento), **MEDIUM** (Medio), **FAST** (Veloce) oppure **CUSTOM** (Personalizzato).
 
 Scegliendo SLOW, MEDIUM o FAST i parametri vengono impostati automaticamente e riportati nel riquadro "Summary" (Riepilogo).
 
@@ -157,12 +157,12 @@ All'apertura del Wizard è selezionato CUSTOM, con i valori iniziali indicati di
 
 * **Tmax - Durata della Simulazione (ore):** Slider da 1 h a 48 h, con valore iniziale di 2 h; il valore può essere modificato anche con i pulsanti − e + presenti nel riquadro "Summary" (Riepilogo). Selezionare una durata pari o superiore alla durata dell'evento fluviale, cioè del rilascio più lungo; ad esempio, se il rilascio più lungo dura 2 ore, la simulazione deve essere di almeno 2 ore.
 * **Manning Coefficient - Coefficiente di Manning (adimensionale):** Un coefficiente di attrito uniforme ipotizzato nel dominio di calcolo. Il valore iniziale è 0.06 ("smaller is faster": un valore più piccolo rende il calcolo più veloce). Attivando l'interruttore "Set Manning Coefficient" (Imposta il coefficiente di Manning) è possibile modificare il valore; sotto lo slider compare la descrizione del tipo di superficie corrispondente (ad esempio "Rocky, mountain streams", torrenti rocciosi di montagna, con valori tra 0.03 e 0.06).
-* **nl - Numero di pixel per ciascun lato dell'elemento (pixel):** Slider da 5 a 100, con valore iniziale di 50. Per esempio, scegliendo 50 con una risoluzione Lidar di 2 m si ottiene una cella di 100 m. Per Lidar a risoluzione 1-2 m, si consigliano valori tra 20 e 50. La dimensione della cella influisce sul numero totale di celle, indicato sotto lo slider, che a sua volta incide sul tempo di calcolo. Si consiglia di mantenere le celle sotto le 20.000 per tempi di calcolo gestibili (3 minuti per ogni ora di simulazione).
+* **nl - Numero di pixel per ciascun lato dell'elemento (pixel):** Slider da 5 a 100, con valore iniziale di 50. Per esempio, scegliendo 50 con una risoluzione Lidar di 2 m si ottiene una cella di 100 m. Per Lidar a risoluzione 1-2 m, si consigliano valori tra 20 e 50. La dimensione della cella influisce sul numero totale di celle, indicato sotto lo slider, che a sua volta incide sul tempo di calcolo. Si consiglia di mantenere le celle sotto le 20.000 per tempi di calcolo gestibili; il tempo previsto per la simulazione è indicato nel riquadro "Summary" (Riepilogo).
 * **Delta T - Passo di Integrazione Numerico (sec):** Slider da 6 secondi a 15 minuti, con valore iniziale di 30 secondi. Un passo più piccolo rende la simulazione più precisa ma più lenta.
 * **Ti - Intervallo di Tempo per gli Output (sec):** Slider da 1 minuto a 3 ore, con valore iniziale di 3600 secondi. Definisce l'intervallo per la produzione degli output; sotto lo slider è indicato il numero totale di risultati prodotti.
 * **Apply interpolation (Applica interpolazione):** Interruttore, inizialmente disattivato, che consente di interpolare i risultati della simulazione con il metodo IDW (Inverse Distance Weighting, interpolazione a distanza inversa pesata).
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FYYqWCa50fAmR17zI8gsV%2F05_Wizard_step4_UnTrim_Settings.jpg?alt=media&#x26;token=b7c983c2-e3df-4f95-8266-c2251ba57249" alt=""><figcaption><p>Settings" (Impostazioni) - modello UNTRIM</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/05_Wizard_step4_UnTrim_Settings.jpg" alt=""><figcaption><p>Settings (Impostazioni) - modello UnTrim</p></figcaption></figure>
 
 **Modello SWClone:** il modello SWClone, un modello idrodinamico più veloce e performante che permette simulazioni ad alta risoluzione, propone gli stessi preset **SLOW** (Lento), **MEDIUM** (Medio), **FAST** (Veloce) e **CUSTOM** (Personalizzato). Il riquadro "Summary" (Riepilogo) riporta i parametri Tmax, Manning, nl, Delta T, Ti e Damage model; con il preset MEDIUM i valori sono Tmax 2 h, Manning 0.06, nl 5 pixel, Delta T 6 s e Ti 300 s (24 salvataggi). La descrizione completa del modello è nella pagina [swclone.md](../../modelli-di-allagamento-hazard-saferplaces/swclone.md "mention").
 
@@ -181,7 +181,7 @@ Il calcolo del danno economico viene eseguito inizialmente con le seguenti ipote
 
 Nello step "MODEL" (Modello) del Wizard, portando su "on" l'interruttore "Apply damage" (Applica danno), è possibile attivare il calcolo del danno economico per ogni edificio inserito: il danno viene stimato a partire dalla profondità dell'allagamento simulata.
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FOBK0wOxHNyYxMD7S4IAq%2Frain_fluvial.png?alt=media&#x26;token=fa508952-5325-46e1-944b-2d92f9aa850b" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/rain_fluvial (1).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -193,7 +193,7 @@ Nell'ultimo step, "Add a note to describe this simulation" (Aggiungi una nota pe
 
 Cliccando sul pulsante "EDIT NOTE" (Modifica nota) è possibile modificare il testo della nota e inserire metadati e dettagli descrittivi della simulazione appena creata (massimo 1024 caratteri).
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2Fm6cYDa2kn0fMtgXr9Rzw%2F08_Wizard_step5_Note.jpg?alt=media&#x26;token=90c5fc91-a1c6-418a-a46c-35790be46367" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/08_Wizard_step5_Note.jpg" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -204,8 +204,6 @@ Cliccando sul pulsante "EDIT NOTE" (Modifica nota) è possibile modificare il te
 Cliccando sul pulsante "RUN" (Esegui), posizionato in basso a destra nell'ultimo step, si attiva l'esecuzione della simulazione creata.\
 Dopo il lancio, il Pannello di Controllo visualizzerà l'esecuzione del processo con lo stato di avanzamento.
 
-<figure><img src="https://1562464089-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6c2VPF8JkgWbiOXryLoV%2Fuploads%2FEYmIslvL5VV3O6rb9LEf%2Ffluviale_run.png?alt=media&#x26;token=9f3cb2da-8dfd-4a01-9b95-4073c546c55d" alt=""><figcaption><p>Run Simulazione fluviale</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/fluviale_run.png" alt=""><figcaption><p>Run Simulazione fluviale</p></figcaption></figure>
 
 </details>
-
-##

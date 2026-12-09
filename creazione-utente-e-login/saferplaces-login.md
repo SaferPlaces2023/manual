@@ -49,6 +49,4 @@ Inserendo l'indirizzo email il sistema invierà via email le credenziali smarrit
 
 <figure><img src="../.gitbook/assets/Screenshot 2024-10-09 at 22.47.01.png" alt=""><figcaption><p>Recupero Password</p></figcaption></figure>
 
->
-
 ***

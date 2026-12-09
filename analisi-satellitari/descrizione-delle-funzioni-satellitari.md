@@ -31,6 +31,6 @@ layout:
 
 Nell'ambito di un programma ESA In-Cubed, SaferPlaces ha sviluppato nuove funzionalità in grado di analizzare e processare dati satellitari.
 
-In particolare le nuove funzioni consentono alla piattaforma SaferPlaces di sfruttare algoritmi personalizzati basati sui prodotti satellitari (Capella, Sentinel, ICEYE, Cosmo Sky Med) per fornire automaticamente il seguente layer:
+In particolare le nuove funzioni consentono alla piattaforma SaferPlaces di sfruttare algoritmi personalizzati basati sui prodotti satellitari (Copernicus Sentinel e COSMO-SkyMed) per fornire automaticamente il seguente layer:
 
 * [safersat.md](safersat.md "mention") - Mappatura dell'estensione delle aree allagate in condizioni di post-evento
