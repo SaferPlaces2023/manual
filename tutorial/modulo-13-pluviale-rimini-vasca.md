@@ -150,8 +150,6 @@ Carica il layer WD della seconda simulazione e scegli **Show max** anche per lui
 
 Dalla barra superiore apri **Volume/Damage tools** e scegli **Volume**.
 
-<figure><img src="../.gitbook/assets/rimini-vasca-r31-strumento-volume-attivo.jpg" alt="Lo strumento Volume attivo, con la mappa zoomata sulla vasca"><figcaption><p>Lo strumento Volume attivo, con la mappa zoomata sulla vasca</p></figcaption></figure>
-
 Disegna un poligono attorno alla vasca: fai clic sui vertici e chiudi con un doppio clic sull'ultimo. Qui l'area è di circa 0,1 km². Il pannello **Volume Chart** a sinistra mostra, per ogni layer attivo, il volume d'acqua (m³) e la profondità massima (_Height_, m) dentro il poligono.
 
 {% hint style="warning" %}
@@ -172,10 +170,10 @@ Il grafico può impiegare anche più di un minuto ad aggiornarsi dopo la chiusur
 
 Nell'area intorno alla vasca il volume d'acqua scende di quasi quattro quinti e la profondità massima passa da circa 3,8 m a 3,2 m. Il grafico mostra anche le barre dei singoli istanti (@3600, @7200), ma per confrontare gli scenari conta l'inviluppo `.max`.
 
-La profondità massima cala molto meno del volume: nel poligono restano celle profonde che la vasca, che è un punto, raggiunge solo in parte. Per isolare l'effetto locale, riduci il poligono attorno alla vasca: con un'area di circa 0,03 km² nei nostri test la differenza di profondità massima è risultata più marcata (da 3,76 a 2,52 m).
+La profondità massima cala molto meno del volume: nel poligono restano celle profonde che la vasca, che è un punto, raggiunge solo in parte. Per isolare l'effetto locale, riduci il poligono attorno alla vasca: con un'area minore la differenza di profondità massima risultata più marcata.
 
 {% hint style="info" %}
-Il poligono è disegnato a mano: cambiandone forma o dimensione i valori cambiano. Il poligono vale per tutti i layer attivi, ma se rifai l'analisi su altre varianti ridisegnalo il più possibile uguale. Il Volume Chart mostra solo i layer accesi: se manca una barra, controlla che il layer corrispondente sia attivo.
+Il poligono è disegnato a mano: cambiandone forma o dimensione i valori cambiano. Il poligono vale per tutti i layer attivi. Il Volume Chart mostra solo i layer accesi: se manca una barra, controlla che il layer corrispondente sia attivo.
 {% endhint %}
 
 La vasca predefinita ha 100.000 m³ di capacità, un valore volutamente generoso. Per un dimensionamento realistico riduci la capacità e rifai la simulazione.
@@ -191,7 +189,7 @@ La vasca predefinita ha 100.000 m³ di capacità, un valore volutamente generoso
 **Per approfondire:**
 
 * prova capacità diverse (per esempio 5.000 e 20.000 m³) e osserva da che valore l'effetto smette di crescere;
-* sposta la vasca in un altro quartiere e confronta l'effetto con lo stesso poligono;
+* sposta la vasca in un altro quartiere e confronta l'effetto;
 * attiva **Apply damage** al passo MODEL e usa il Damage Chart per confrontare il danno economico;
 * esporta le mappe dei massimi (tasto destro sul layer › **Export**) per lavorarle in un GIS;
 * nel [Modulo 14](modulo-14-pluviale-rimini-infiltrazione.md) la stessa pioggia viene usata per valutare l'effetto di un suolo più permeabile.
@@ -200,7 +198,7 @@ La vasca predefinita ha 100.000 m³ di capacità, un valore volutamente generoso
 ## Controlla il risultato
 
 * [ ] La prima simulazione `RAIN_40mmh_2h_senza_tank` è completata, con UnTrim CUSTOM e interpolazione attiva.
-* [ ] Hai individuato sulla mappa dei massimi un'area urbana molto allagata.
+* [ ] Hai individuato sulla mappa dei massimi un'area urbana allagata.
 * [ ] Nel passo STORAGE della seconda simulazione è selezionata una sola vasca, e la nota la riporta.
 * [ ] Hai acceso i due `.max` e letto nel Volume Chart volume e profondità massima nello stesso poligono.
 * [ ] Sai spiegare perché il volume cala molto più della profondità massima.
