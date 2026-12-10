@@ -30,13 +30,7 @@ I tempi di calcolo sono quelli misurati nell'ambiente di test e possono variare 
 
 ## 12.1 Prepara il progetto
 
-Apri il progetto **Modena**. Per questo scenario ci interessa solo la pioggia, quindi spegni i layer fluviali, così non compaiono nelle mappe: nel pannello **Layers** togli la spunta a **riverevent** (gruppo Events) e al gruppo **River**, con il suo layer di allagamento. Spegni anche **embankments** (gli argini) e gli eventuali risultati di simulazioni precedenti, per avere una mappa pulita.
-
-<figure><img src="../.gitbook/assets/modena-p01-layers-river-spenti.jpg" alt="Il pannello Layers con i layer fluviali e gli argini spenti"><figcaption><p>Il pannello Layers con i layer fluviali e gli argini spenti</p></figcaption></figure>
-
-{% hint style="info" %}
-Spegnere un layer lo nasconde soltanto. Il riepilogo della simulazione dirà comunque _Embankments are taken into account_: gli argini restano nel calcolo.
-{% endhint %}
+Apri il progetto **Modena**.&#x20;
 
 ## 12.2 Apri il wizard della pioggia
 

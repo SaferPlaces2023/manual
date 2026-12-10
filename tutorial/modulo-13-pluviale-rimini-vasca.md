@@ -200,7 +200,7 @@ La vasca predefinita ha 100.000 m³ di capacità, un valore volutamente generoso
 ## Controlla il risultato
 
 * [ ] La prima simulazione `RAIN_40mmh_2h_senza_tank` è completata, con UnTrim CUSTOM e interpolazione attiva.
-* [ ] Hai individuato sulla mappa dei massimi un'area urbana molto allagata, escludendo canali e specchi d'acqua.
+* [ ] Hai individuato sulla mappa dei massimi un'area urbana molto allagata.
 * [ ] Nel passo STORAGE della seconda simulazione è selezionata una sola vasca, e la nota la riporta.
 * [ ] Hai acceso i due `.max` e letto nel Volume Chart volume e profondità massima nello stesso poligono.
 * [ ] Sai spiegare perché il volume cala molto più della profondità massima.
