@@ -66,4 +66,11 @@ Cliccando sui tre puntini in alto a destra del nome del progetto, è possibile:
 
 <figure><img src=".gitbook/assets/04_Menu_progetto.png" alt=""><figcaption><p>Menù del progetto</p></figcaption></figure>
 
+
+
 Per il dettaglio delle singole operazioni si rimanda alle pagine della sezione [Gestione Progetti](gestione-progetti/).
+
+{% embed url="https://drive.google.com/file/d/1N4vF0YNUbnp6idlrYu7pUGy2f4wc_mG1/view?usp=drive_link" %}
+
+
+
