@@ -25,15 +25,15 @@ Per una descrizione generale delle misure di mitigazione e dei loro effetti si r
 
 **Passo 1 - Selezionare lo strumento.** Dopo aver aperto il progetto, si clicca sul pulsante **Strumenti di modifica del DTM** (DTM editing tools) della Barra superiore e si sceglie la voce **Muro** (Wall) dal menù che si apre.
 
-<figure><img src="../.gitbook/assets/01_menu_dtm_editings_tools.png" alt=""><figcaption><p><em>Menù Strumenti di modifica del DTM (DTM editing tools) con le voci Muro (Wall) e Buchi (Holes).</em></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/01 Menu strumenti DTM.png" alt=""><figcaption><p><em>Menù Strumenti di modifica del DTM (DTM editing tools) con le voci Muro (Wall) e Buchi (Holes).</em></p></figcaption></figure>
 
 **Passo 2 - Leggere il suggerimento.** Dopo la selezione dello strumento, spostando il puntatore sulla mappa compare il suggerimento "Doppio clic per disegnare" (Double-click to draw). In basso, una barra di aiuto riporta: "Modifica muro" (Edit wall), Clic seleziona, Shift selezione multipla, Shift+Trascina area, Clic destro opzioni, Doppio clic su spazio vuoto o Esc per disegnare.
 
-<figure><img src="../.gitbook/assets/02_suggerimento_right_click_new.jpg" alt=""><figcaption><p><em>Suggerimento mostrato sulla mappa dopo la selezione dello strumento Muro (Wall).</em></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/02 Suggerimento doppio clic.png" alt=""><figcaption><p><em>Suggerimento mostrato sulla mappa dopo la selezione dello strumento Muro (Wall).</em></p></figcaption></figure>
 
 **Passo 3 - Avviare un nuovo elemento.** Si può fare doppio clic su un punto vuoto della mappa, oppure cliccare con il tasto destro e scegliere **Nuovo** (New). Il menù contestuale contiene le voci **Nuovo** (New), **Modifica** (Edit), **Elimina** (Delete) e **Svuota** (Clear), seguite dai parametri dell'elemento.
 
-<figure><img src="../.gitbook/assets/03_menu_contestuale_wall_new.jpg" alt=""><figcaption><p><em>Menù contestuale dello strumento Muro (Wall) con la voce Nuovo (New).</em></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/03 Menu contestuale muro.png" alt=""><figcaption><p><em>Menù contestuale dello strumento Muro (Wall) con la voce Nuovo (New).</em></p></figcaption></figure>
 
 **Passo 4 - Disegnare la linea.** Si cliccano sulla mappa i punti (vertici) che compongono il muro, seguendo il tracciato desiderato. In basso la barra di aiuto riporta: "Disegno muro" (Draw wall), Clic aggiungi un vertice, Doppio clic termina, Ctrl+Z ultimo vertice, Esc o Clic destro annulla il tracciato, Clic su un elemento per modificarlo. Durante il disegno l'etichetta mostra il nome dell'elemento e la lunghezza del tracciato (ad esempio "wall-1 0.40km").
 
@@ -52,7 +52,7 @@ Per una descrizione generale delle misure di mitigazione e dei loro effetti si r
 | **Pendenza** (Slope)       | Inclinazione dei fianchi del muro: 30°, 45°, 60° oppure 90°                                    | 90°                |
 | **Width \[m]** (Larghezza) | Larghezza del muro in metri                                                                    | 1                  |
 
-<figure><img src="../.gitbook/assets/06_wall_menu_parametri.png" alt=""><figcaption><p><em>Parametri del muro: Modalità (Mode), Height (Altezza), Pendenza (Slope) e Width (Larghezza).</em></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/06 Parametri muro.png" alt=""><figcaption><p><em>Parametri del muro: Modalità (Mode), Height (Altezza), Pendenza (Slope) e Width (Larghezza).</em></p></figcaption></figure>
 
 **Passo 7 - Impostare l'altezza.** Si seleziona il campo numerico di Height \[m] (Altezza), si digita il valore desiderato, ad esempio 3, e si preme Invio. Il valore viene salvato in automatico.
 
@@ -70,11 +70,15 @@ Per una descrizione generale delle misure di mitigazione e dei loro effetti si r
 Per modificare o eliminare un muro già disegnato si seleziona l'elemento e si utilizzano dal menù contestuale le voci **Modifica** (Edit) ed **Elimina** (Delete). I parametri possono essere cambiati in qualsiasi momento riaprendo il menù dell'elemento.
 {% endhint %}
 
+### _Video esempio creazione di un muro_
+
+{% embed url="https://drive.google.com/file/d/1PQJpmwo5g1yd5WStg1P0JJF1vwfM5LuR/view?usp=drive_link" %}
+
 ## Disegnare un buco (Holes)
 
 **Passo 1 - Selezionare lo strumento.** Dal menù **Strumenti di modifica del DTM** (DTM editing tools) della Barra superiore si sceglie la voce **Buchi** (Holes), come mostrato nella Figura seguente.
 
-<figure><img src="../.gitbook/assets/01_menu_dtm_editings_tools (1).png" alt=""><figcaption><p><em>Menù Strumenti di modifica del DTM (DTM editing tools) con le voci Muro (Wall) e Buchi (Holes).</em></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/01 Menu strumenti DTM.png" alt=""><figcaption><p><em>Menù Strumenti di modifica del DTM (DTM editing tools) con le voci Muro (Wall) e Buchi (Holes).</em></p></figcaption></figure>
 
 **Passo 2 - Avviare un nuovo elemento.** Si può fare doppio clic su un punto vuoto della mappa, oppure cliccare con il tasto destro e scegliere **Nuovo** (New). Il menù contestuale contiene le voci **Nuovo** (New), **Modifica** (Edit), **Elimina** (Delete) e **Svuota** (Clear), seguite dal parametro **Depth \[m]** (Profondità).
 
@@ -130,3 +134,7 @@ Per selezionare più elementi si tiene premuto il tasto **Shift** durante il cli
 {% hint style="warning" %}
 Gli elementi di Modifica del terreno (Ground Modification) modificano la quota del DTM del progetto. Dopo averli disegnati si consiglia di controllarne posizione e parametri prima di avviare una simulazione, perché l'effetto sui risultati dipende direttamente da altezza, profondità e forma degli elementi inseriti. Per la definizione degli scenari si rimanda alla pagina [definizione-scenario-source-scenarios](definizione-scenario-source-scenarios/ "mention").
 {% endhint %}
+
+### _Video esempio creazione di una buca_
+
+{% embed url="https://drive.google.com/file/d/13vqS-hmqBsv00tNvaT-Je_feErvsbXas/view?usp=drive_link" %}

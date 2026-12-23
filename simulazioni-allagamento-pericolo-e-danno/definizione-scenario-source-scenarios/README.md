@@ -12,7 +12,7 @@ Per procedere con le simulazioni, si accede alla scheda "Source Scenarios" (Scen
 Il primo elemento delle attività nel pannello a sinistra è denominato _Source Scenarios_ (scenari sorgente) ed è utilizzato per eseguire simulazioni di alluvione.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Screenshot 2024-10-10 at 00.12.02.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/scenari.png" alt=""><figcaption></figcaption></figure>
 
 Sono stati sviluppati modelli innovativi ed efficienti per tutte e tre le fonti di allagamento:
 
